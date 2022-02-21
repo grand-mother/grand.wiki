@@ -13,21 +13,40 @@ Docker is a solution of [virtualization](https://en.wikipedia.org/wiki/OS-level_
 Installation
 -----------
 
-Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS. Namming convention of docker image: 
-```
-<name image>:<tag>
-```
-
-When <tag> isn't specified the default value is 
-```
-latest
-```
+Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS.
 
 
 Images
 ------
 
 A Docker image is a read-only template used to build containers. Images are used to store and ship applications.
+
+### Naming convention
+
+The docker image has always a version called 'tag', so the complete name of Docker image is:
+```
+<name image>:<tag>
+```
+When ```<tag>``` isn't specified the default value is 
+```
+latest
+```
+
+### List of docker images on my computer
+
+Given by
+```
+docker image ls
+```
+
+Example of response
+```
+REPOSITORY                 TAG                   IMAGE ID       CREATED        SIZE
+jcolley/grandlib_eclipse   0.1                   159bfcba4463   2 weeks ago    3.11GB
+jcolley/grandlib_eclipse   latest                159bfcba4463   2 weeks ago    3.11GB
+grandlib_eclipse           latest                159bfcba4463   2 weeks ago    3.11GB
+
+```
 
 Containers
 ----------
@@ -38,9 +57,10 @@ A container is created from Docker image and a set of parameters. You can have y
 Pull a GRANDLIB image from DockerHub
 ==================================
 
-You can find [here](https://hub.docker.com/) different docker image of GRANDLIB.  No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal
+You can find [here](https://hub.docker.com/) different docker image of GRANDLIB.  No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal, example:
 
 ```
+docker pull jcolley/grandlib_release:latest
 ```
 
 
