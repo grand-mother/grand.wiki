@@ -13,7 +13,7 @@ To enable correctly graphics you can the follow tutorial configuration:
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
 
 
-A specific documentation for users is available [here](https://grand-mother.github.io/grand-docs/).
+A specific documentation for GRANDLIB users is available [here](https://grand-mother.github.io/grand-docs/).
 
 For production in data center, you can create from Docker image a [Singularity](https://sylabs.io/guides/latest/user-guide/) image with this command:
 ```
