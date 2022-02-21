@@ -1,8 +1,6 @@
 We present here the basic concept and command/options to use Docker for GRANDLIB.
 
 
-[test link](docker_quickstart/test)
-
 Docker images and containers
 ===========================
 
