@@ -85,6 +85,10 @@ You can create and execute a container directly with [docker run](https://docs.d
 docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]
 ```
 
+else you must use two commands
+* [docker create](https://docs.docker.com/engine/reference/commandline/create/)
+* [docker start](https://docs.docker.com/engine/reference/commandline/start/)
+
 Pull a GRANDLIB image from DockerHub
 ==================================
 
