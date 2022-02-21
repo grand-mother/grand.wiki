@@ -18,9 +18,13 @@ Follow the installation procedure given by [Docker documentation](https://docs.d
 Images
 ------
 
+A Docker image is a read-only template used to build containers. Images are used to store and ship applications.
 
 Containers
 ----------
+
+A container is created from Docker image and a set of parameters. You can have you multiple containers from the same image.
+
 
 Pull a Docker image from DockerHub
 ==================================
