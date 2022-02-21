@@ -13,7 +13,16 @@ Docker is a solution of [virtualization](https://en.wikipedia.org/wiki/OS-level_
 Installation
 -----------
 
-Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS.
+Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS. Namming convention of docker image: 
+```
+<name image>:<tag>
+```
+
+When <tag> isn't specified the default value is 
+```
+latest
+```
+
 
 Images
 ------
