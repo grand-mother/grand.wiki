@@ -38,6 +38,13 @@ Minimal git configuration for github
 * How define your token github for quality tool
 * How define user and mail in your commit and push
 
+You must define the email associated with your git account before pushing with this command
+```
+$ git config --local user.email <mail defined in github>
+```
+
+
+
 
 Development environment
 -----------------------
