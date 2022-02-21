@@ -110,9 +110,15 @@ Interactive session with GRANDLIB container
 By default , GRANDLIB image start with shell bash, so just ```-it``` option
 
 ```
-docker run -it jcolley/grandlib_release
+jcolley:~$ docker run -it jcolley/grandlib_eclipse
+root@b9f1a9f0f700:/home# pwd
+/home
+root@b9f1a9f0f700:/home# exit
+jcolley:~$ 
+
 ```
 
+A another way to exit container is crtl+d
 
 Link a local directory with your containers
 ===========================================
