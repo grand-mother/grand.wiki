@@ -6,14 +6,14 @@ We present here the basic concept and command to use Docker for GRANDLIB.
 Docker images and containers
 ===========================
 
+Docker is a solution of [virtualization](https://en.wikipedia.org/wiki/OS-level_virtualization) which has the particularity of being available on the 3 most used operating systems (Linux, Windows, MacOS), which makes it a simple solution for a large distributing applications and software libraries
+
 Reference
 ---------
 
 * [Wiki](https://en.wikipedia.org/wiki/Docker_(software))
 * [Docker CLI](https://docs.docker.com/engine/reference/commandline/cli/)
 
-
-Docker is a solution of [virtualization](https://en.wikipedia.org/wiki/OS-level_virtualization) which has the particularity of being available on the 3 most used operating systems (Linux, Windows, MacOS), which makes it a simple solution for a large distributing applications and software libraries
 
 Installation
 -----------
