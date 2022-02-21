@@ -24,7 +24,7 @@ Follow the installation procedure given by [Docker documentation](https://docs.d
 Images
 ------
 
-A Docker image is a read-only template used to build containers. Images are used to store and ship applications.
+A Docker image is a read-only template used to build containers. Images are used to store and ship applications/libraries.
 
 ### Naming convention and ID
 
