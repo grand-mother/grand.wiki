@@ -57,23 +57,26 @@ Containers
 
 A container is created from Docker image and a set of parameters. A container is a runnable instance of an Docker image. You can have you multiple containers from the same image. A container has his own storage space in read/write mode, which allows it to evolve, to specialize in relation to the original image. 
 
-### Naming convention and id
+### Naming convention
 
-Containers isn't versioned and has a 'simple' name. You can choice it at creation else docker create 
+Containers isn't versioned and has a 'simple' name. You can choice it at creation else docker create it for you with random words.
 
-### List of docker images on my computer
+### List of docker containers on my computer
 
 Given by
 ```
-docker image ls
+docker ps -a 
 ```
+
+used ```-a``` for all, else return only the running container list 
 
 Example of response
 ```
-REPOSITORY                 TAG                   IMAGE ID       CREATED        SIZE
-jcolley/grandlib_eclipse   0.1                   159bfcba4463   2 weeks ago    3.11GB
-jcolley/grandlib_eclipse   latest                159bfcba4463   2 weeks ago    3.11GB
-grandlib_eclipse           latest                159bfcba4463   2 weeks ago    3.11GB
+CONTAINER ID   IMAGE                  COMMAND                  CREATED        STATUS                   PORTS                                       NAMES
+4e565c11b0e0   grandlib_eclipse       "/bin/bash"              2 weeks ago    Exited (0) 2 weeks ago                                               eclipse2
+854ff1525f20   grandlib_eclipse       "/bin/bash"              2 weeks ago    Exited (0) 2 weeks ago                                               eclipse
+1321207dae88   grandlib_dev_eclipse   "/bin/bash"              2 weeks ago    Exited (0) 2 weeks ago                                               eclipse_gd
+e6e93e602f5a   sonarqube:lts          "bin/run.sh bin/sona…"   4 months ago   Up 4 seconds             0.0.0.0:9000->9000/tcp, :::9000->9000/tcp   sonarqube
 
 ```
 
