@@ -104,9 +104,11 @@ Re-used a container
 Clean commands
 ==============
 
-Images
-------
+Start to clean containers and after docker images.
 
 
 Containers
 ----------
+
+Images
+------
