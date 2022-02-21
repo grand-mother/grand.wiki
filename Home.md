@@ -6,18 +6,21 @@ Constraints to use GRANDLIB
 Users
 =====
 
-You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). To enable correctly graphics you can the follow tutorial configuration:
+You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
+To enable correctly graphics you can the follow tutorial configuration:
 * [Graphic configuration for Docker under Linux](docker_graphics_linux)
 * [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
 
+
 A specific documentation for users is available [here](https://grand-mother.github.io/grand-docs/).
 
-For production in data center, you can create from docker image a singularity image with this command:
+For production in data center, you can create from docker image a [Singularity](https://sylabs.io/guides/latest/user-guide/) image with this command:
 ```
 singularity build grandlib_release.sif docker://jcolley/grandlib_release
 ```
 
+You can find an example of Singularity use with bacth system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html).
 
 
 Developers
