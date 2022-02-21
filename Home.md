@@ -11,13 +11,14 @@ You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](
 * [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
 
+A specific documentation for users is available [here](https://grand-mother.github.io/grand-docs/).
 
 For production in data center, you can create from docker image a singularity image with this command:
 ```
 singularity build grandlib_release.sif docker://jcolley/grandlib_release
 ```
 
-A specific documentation for users is available [here](https://grand-mother.github.io/grand-docs/).
+
 
 Developers
 ===========
