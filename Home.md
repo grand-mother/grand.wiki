@@ -15,7 +15,7 @@ To enable correctly graphics you can the follow tutorial configuration:
 
 A specific documentation for users is available [here](https://grand-mother.github.io/grand-docs/).
 
-For production in data center, you can create from docker image a [Singularity](https://sylabs.io/guides/latest/user-guide/) image with this command:
+For production in data center, you can create from Docker image a [Singularity](https://sylabs.io/guides/latest/user-guide/) image with this command:
 ```
 singularity build grandlib_release.sif docker://jcolley/grandlib_release
 ```
