@@ -23,7 +23,7 @@ A Docker image is a read-only template used to build containers. Images are used
 
 ### Naming convention and ID
 
-The docker image is defined by a name and a tag, so the complete name of Docker image is:
+The docker image is defined by a name and a tag, so the 'complete name' of Docker image is:
 ```
 <name image>:<tag>
 ```
@@ -32,7 +32,7 @@ When ```<tag>``` isn't specified the default value is
 latest
 ```
 
-A docker image can be also defined by a ID, and different complete name of Docker image can have the same ID.
+A docker image can be also defined by a ID, and different 'complete name' of Docker image can have the same ID.
 
 ### List of docker images on my computer
 
