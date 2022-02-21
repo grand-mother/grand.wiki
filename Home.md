@@ -37,7 +37,7 @@ Minimal configuration for git/github
 
 * How define your token github for quality tool
 
-The github tokens can be generated with different rights, you must select workflow in (setting/developer setting/Personal accs token/generate new token). Else the CI isn't executed, quality report aren't generated and doesn't send to SonarQube server.
+The github tokens can be generated with different rights, you must select workflow in (setting/developer setting/Personal accs token/generate new token). **Otherwise the CI isn't executed, quality report isn't generated and isn't send to SonarQube server.**
 
 
 * How define user and mail in your commit and push
