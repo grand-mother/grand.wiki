@@ -52,10 +52,13 @@ IDE and Docker
 
 See dedicated page to use [Eclipse to develop GRANDLIB](docker-eclipse)
 
-### Pycharm
+### PyCharm
+
+With professional version, you can use docker image as environment definition, see readme of [grandlib_dev](https://hub.docker.com/r/jcolley/grandlib_dev)
 
 ### VScode
 
+to do
 
 Administrators
 ==============
