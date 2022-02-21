@@ -42,7 +42,7 @@ Minimal git configuration for github
 Development environment
 -----------------------
 
-A docker image with GRANDLIB environment is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v```, see basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
+A docker image with [GRANDLIB environment](https://hub.docker.com/r/jcolley/grandlib_dev/tags) is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v```, see basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
 
 Administrators
 ==============
