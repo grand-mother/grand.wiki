@@ -1,0 +1,15 @@
+{{toc}}
+
+h1. Users
+
+h1. Developpers
+
+h1. Administrators
+
+h2. Code quality tools
+
+h2. SonarQube configuration
+
+h2. Continuous integration
+
+h2. Docker images generation and repository
