@@ -26,10 +26,16 @@ Containers
 A container is created from Docker image and a set of parameters. You can have you multiple containers from the same image. A container has his own storage space in read/write mode, which allows it to evolve, to specialize in relation to the original image. 
 
 
-Pull a Docker image from DockerHub
+Pull a GRANDLIB image from DockerHub
 ==================================
 
-Interactive session with GRANDLIB image
+You can find [here](https://hub.docker.com/) different docker image of GRANDLIB.  No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal
+
+```
+```
+
+
+Interactive session with GRANDLIB container
 =======================================
 
 
