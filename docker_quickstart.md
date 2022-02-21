@@ -23,7 +23,7 @@ A Docker image is a read-only template used to build containers. Images are used
 Containers
 ----------
 
-A container is created from Docker image and a set of parameters. You can have you multiple containers from the same image.
+A container is created from Docker image and a set of parameters. You can have you multiple containers from the same image. A container has his own storage space in read/write mode, which allows it to evolve, to specialize in relation to the original image. 
 
 
 Pull a Docker image from DockerHub
