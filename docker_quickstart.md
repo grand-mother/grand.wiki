@@ -23,7 +23,7 @@ Interactive session with GRANDLIB image
 Link a local directory with your containers
 ===========================================
 
-Rused a container
+Re-used a container
 =================
 
 
