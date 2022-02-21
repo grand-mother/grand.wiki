@@ -10,7 +10,7 @@ Use a GRANDLIB release
 ----------------------
 
 You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
-To enable correctly graphics you can the follow tutorial configuration:
+To enable correctly graphics you can review the following tutorials:
 * [Graphic configuration for Docker under Linux](docker_graphics_linux)
 * [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
