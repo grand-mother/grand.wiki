@@ -20,7 +20,7 @@ For production in data center, you can create from Docker image a [Singularity](
 singularity build grandlib_release.sif docker://jcolley/grandlib_release
 ```
 
-You can find an example of Singularity use with bacth system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html).
+You can find an example of Singularity use with bacth system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html#submitting-a-job-into-a-container).
 
 
 Developers
