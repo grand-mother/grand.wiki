@@ -50,8 +50,6 @@ grandlib_eclipse           latest                539braba7865   2 weeks ago    3
 
 ```
 
-
-
 Containers
 ----------
 
@@ -80,10 +78,17 @@ e6e93e602f5a   sonarqube:lts          "bin/run.sh bin/sona…"   4 months ago   
 
 ```
 
+### Run/start a container from image
+
+You can create and execute a container directly with [docker run](https://docs.docker.com/engine/reference/run/) command
+```
+docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]
+```
+
 Pull a GRANDLIB image from DockerHub
 ==================================
 
-You can find [here](https://hub.docker.com/) different docker image of GRANDLIB.  No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal, example:
+You can find [here](https://hub.docker.com/) different docker images of GRANDLIB.  No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal, example:
 
 ```
 docker pull jcolley/grandlib_release:latest
@@ -92,6 +97,11 @@ docker pull jcolley/grandlib_release:latest
 
 Interactive session with GRANDLIB container
 =======================================
+
+Given by
+
+```
+```
 
 
 Link a local directory with your containers
