@@ -118,10 +118,54 @@ jcolley:~$
 
 ```
 
-A another way to exit container is crtl+d
+The default working directory is ```/home```. A another way to exit container is crtl+d
 
-Link a local directory with your containers
+Link a local directory in your containers
 ===========================================
+
+You can link a local directory in your containers with option -v (for volume). 
+Example where:
+1. I created a file in local directory
+
+```
+jcolley$ touch newfile.txt
+jcolley$ ls -l
+total 12
+drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
+-rw-r--r--  1 jcolley informatique    0 févr. 21 15:53 newfile.txt
+```
+2. create a container with option ```-v `pwd`:/home/colley``` to link current directory and retrieve it in container, use ```--rm``` to delete container at exit
+```
+jcolley$ docker run -it --rm -v `pwd`:/home/colley jcolley/grandlib_release
+root@98b14f2a68c9:/home# cd /home/colley
+root@98b14f2a68c9:/home/colley# ls -l
+total 12
+drwxr-xr-x 16 20748 200 4096 Feb  3 15:45 grand
+-rw-r--r--  1 20748 200    0 Feb 21 14:53 newfile.txt
+```
+3. create  a file in container in the directory linked
+4. exit docker
+```
+root@98b14f2a68c9:/home/colley# touch new_file_from_container.txt
+root@98b14f2a68c9:/home/colley# ls -l
+total 20
+drwxr-xr-x 16 20748  200 4096 Feb  3 15:45 grand
+-rw-r--r--  1 root  root    0 Feb 21 14:53 new_file_from_container.txt
+-rw-r--r--  1 20748  200    0 Feb 21 14:53 newfile.txt
+root@98b14f2a68c9:/home/colley# exit
+```
+5. check if file created under existed
+```
+jcolley$ ls -l
+total 20
+drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
+-rw-r--r--  1 root    root            0 févr. 21 15:53 new_file_from_container.txt
+-rw-r--r--  1 jcolley informatique    0 févr. 21 15:53 newfile.txt
+```
+
+**Note**:
+
+The file created under container has **root owner** !
 
 Re-used a container
 =================
