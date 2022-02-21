@@ -1,13 +1,19 @@
 We present here the basic concept and command to use Docker for GRANDLIB.
 
 
-Installation
-============
 
-Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS.
 
 Docker images and containers
 ===========================
+
+[Wiki reference]()
+
+Docker is a solution of [virtualization](https://en.wikipedia.org/wiki/OS-level_virtualization) which has the particularity of being available on the 3 most used operating systems (Linux, Windows, MacOS), which makes it a simple solution for a large distributing applications and software libraries
+
+Installation
+-----------
+
+Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS.
 
 Images
 ------
