@@ -50,9 +50,11 @@ IDE and Docker
 
 ### Eclipse
 
+See dedicated page to use [Eclipse to develop GRANDLIB](docker-eclipse)
+
 ### Pycharm
 
-### VCcode
+### VScode
 
 
 Administrators
