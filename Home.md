@@ -1,3 +1,7 @@
+### Constraints to use GRANDLIB
+
+[ROOT library](https://root.cern/install) is used as format for input/ouput data. GRANDLIB provides a binding of [GULL](https://github.com/niess/gull) et [TURTLE](https://github.com/niess/turtle) from C language, but proper installation is not guaranteed on all operating systems . So to prevent any problem installing these three libraries we provide an ubuntu docker image where ROOT is installed and the compilation of GULL and TURTLE is correct.
+
 
 Users
 =====
@@ -8,9 +12,6 @@ Developers
 Development environment
 -----------------------
 
-### Constraints
-
-[ROOT library](https://root.cern/install) is necessary for input/ouput of GRAND library and also a binding of [GULL](https://github.com/niess/gull) et [TURTLE](https://github.com/niess/turtle) from C language. If you don't know how install this libraries on your computer you can use a docker image.
 
 Administrators
 ==============
