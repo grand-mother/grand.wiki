@@ -180,7 +180,7 @@ Instead to create and delete (with --rm option) your container each time, you ca
 2. Create in container storage space, like /home a file
 3. Exit container
 ```
-jcolley:~/projet/grand_wk/docker$ docker run -it --name release_grand -v `pwd`:/home/colley jcolley/grandlib_release
+jcolley$ docker run -it --name release_grand -v `pwd`:/home/colley jcolley/grandlib_release
 root@34f8924399bd:/home# touch container_release_grand.txt
 root@34f8924399bd:/home# ls -l
 total 4
@@ -191,12 +191,13 @@ exit
 ```
 4. Check if container with name release_grand exists
 ```
-jcolley:~/projet/grand_wk/docker$ docker ps -a | grep release_grand
-34f8924399bd   jcolley/grandlib_release   "/bin/bash"              51 seconds ago   Exited (0) 11 seconds ago                                               release_grand
+jcolley$ docker ps -a | grep release_grand
+CONTAINER ID   IMAGE                      COMMAND                  CREATED          STATUS                                     NAMES
+34f8924399bd   jcolley/grandlib_release   "/bin/bash"              51 seconds ago   Exited (0) 11 seconds ago                  release_grand
 ```
 5. Restart it with command ```docker start```
 ```
-jcolley:~/projet/grand_wk/docker$ docker start -ia release_grand
+jcolley$ docker start -ia release_grand
 root@34f8924399bd:/home# ls -l
 total 4
 drwxr-xr-x 7 20748  200 4096 Feb 21 14:53 colley
