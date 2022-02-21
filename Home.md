@@ -6,6 +6,11 @@ Constraints to use GRANDLIB
 Users
 =====
 
+You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). For production in data center, you can create from docker image a singularity image with this command:
+```
+singularity build grandlib_release.sif docker://jcolley/grandlib_release
+```
+
 Developers
 ===========
 
