@@ -1,4 +1,4 @@
-We present here the basic concept and command to use Docker for GRANDLIB.
+We present here the basic concept and command/options to use Docker for GRANDLIB.
 
 
 
