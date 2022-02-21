@@ -1,11 +1,12 @@
+We present here the basic concept and command to use Docker for GRANDLIB.
+
+
 Installation
 ============
 
-* Linux 
-* Windows 10
-* MacOS
+Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS.
 
-Docker image and containers
+Docker images and containers
 ===========================
 
 Images
@@ -15,6 +16,8 @@ Images
 Containers
 ----------
 
+Pull a Docker image from DockerHub
+==================================
 
 Interactive session with GRANDLIB image
 =======================================
