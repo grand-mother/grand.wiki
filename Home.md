@@ -32,9 +32,17 @@ You can find an example of Singularity use with bacth system in [CCIN2P3 documen
 Developers
 ===========
 
+Minimal git configuration for github
+-------------------
+
+* How define your token github for quality tool
+* How define user and mail in your commit and push
+
+
 Development environment
 -----------------------
 
+A docker image with GRANDLIB environment is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v```, see basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
 
 Administrators
 ==============
