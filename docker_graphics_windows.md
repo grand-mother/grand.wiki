@@ -6,4 +6,4 @@ From this [tuto windows](https://dev.to/darksmile92/run-gui-app-in-linux-docker-
 Additionnal explanations
 ========================
 
-To DO
+to do
