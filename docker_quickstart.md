@@ -134,7 +134,7 @@ total 12
 drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
 -rw-r--r--  1 jcolley informatique    0 févr. 21 15:53 newfile.txt
 ```
-2. create a container with option ```-v `pwd`:/home/colley``` to link current directory and retrieve it in container
+2. create a container with option ```-v `pwd`:/home/colley``` to link current directory to /home/colley in container and retrieve it in container
 ```
 jcolley$ docker run -it --rm -v `pwd`:/home/colley jcolley/grandlib_release
 root@98b14f2a68c9:/home# cd /home/colley
@@ -145,7 +145,7 @@ drwxr-xr-x 16 20748 200 4096 Feb  3 15:45 grand
 ```
 **Note**:
 
-```--rm``` option delete container at exit
+```--rm``` option delete container at exit, else you created different container for each ```docker run``` command and add it to container list with status "Exited".
 
 3. create  a file in container in the directory linked
 4. exit docker
@@ -173,6 +173,38 @@ The file created under container has **root owner** !
 
 Re-used a container
 =================
+
+Instead to create and delete (with --rm option) your container each time, you can reused the instance of container with command ```docker start```
+
+1. Create a container with option ```--name release_grand``` instead ```--rm```
+2. Create in container storage space, like /home a file
+3. Exit container
+```
+jcolley:~/projet/grand_wk/docker$ docker run -it --name release_grand -v `pwd`:/home/colley jcolley/grandlib_release
+root@34f8924399bd:/home# touch container_release_grand.txt
+root@34f8924399bd:/home# ls -l
+total 4
+drwxr-xr-x 7 20748  200 4096 Feb 21 14:53 colley
+-rw-r--r-- 1 root  root    0 Feb 21 15:21 container_release_grand.txt
+root@34f8924399bd:/home# exit
+exit
+```
+4. Check if container with name release_grand exists
+```
+jcolley:~/projet/grand_wk/docker$ docker ps -a | grep release_grand
+34f8924399bd   jcolley/grandlib_release   "/bin/bash"              51 seconds ago   Exited (0) 11 seconds ago                                               release_grand
+```
+5. Restart it with command ```docker start```
+```
+jcolley:~/projet/grand_wk/docker$ docker start -ia release_grand
+root@34f8924399bd:/home# ls -l
+total 4
+drwxr-xr-x 7 20748  200 4096 Feb 21 14:53 colley
+-rw-r--r-- 1 root  root    0 Feb 21 15:21 container_release_grand.txt
+root@34f8924399bd:/home# exit
+```
+
+
 
 
 Clean commands
