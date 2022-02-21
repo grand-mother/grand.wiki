@@ -32,7 +32,7 @@ You can find an example of Singularity use with bacth system in [CCIN2P3 documen
 Developers
 ===========
 
-Minimal git configuration for github
+Minimal configuration for git/github
 -------------------
 
 * How define your token github for quality tool
@@ -46,9 +46,6 @@ You must define the email associated with your git account before pushing with t
 ```
 $ git config --local user.email <mail defined in github>
 ```
-
-
-
 
 Development environment
 -----------------------
