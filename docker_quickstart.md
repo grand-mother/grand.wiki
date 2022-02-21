@@ -25,3 +25,14 @@ Link a local directory with your containers
 
 Rused a container
 =================
+
+
+Clean commands
+==============
+
+Images
+------
+
+
+Containers
+----------
