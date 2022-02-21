@@ -21,9 +21,9 @@ Images
 
 A Docker image is a read-only template used to build containers. Images are used to store and ship applications.
 
-### Naming convention and id
+### Naming convention and ID
 
-The docker image has always a version called 'tag', so the complete name of Docker image is:
+The docker image is defined by a name and a tag, so the complete name of Docker image is:
 ```
 <name image>:<tag>
 ```
@@ -31,6 +31,8 @@ When ```<tag>``` isn't specified the default value is
 ```
 latest
 ```
+
+A docker image can be also defined by a ID, and different complete name of Docker image can have the same ID.
 
 ### List of docker images on my computer
 
@@ -44,14 +46,16 @@ Example of response
 REPOSITORY                 TAG                   IMAGE ID       CREATED        SIZE
 jcolley/grandlib_eclipse   0.1                   159bfcba4463   2 weeks ago    3.11GB
 jcolley/grandlib_eclipse   latest                159bfcba4463   2 weeks ago    3.11GB
-grandlib_eclipse           latest                159bfcba4463   2 weeks ago    3.11GB
+grandlib_eclipse           latest                539braba7865   2 weeks ago    3.45GB
 
 ```
+
+
 
 Containers
 ----------
 
-A container is created from Docker image and a set of parameters. You can have you multiple containers from the same image. A container has his own storage space in read/write mode, which allows it to evolve, to specialize in relation to the original image. 
+A container is created from Docker image and a set of parameters. A container is a runnable instance of an Docker image. You can have you multiple containers from the same image. A container has his own storage space in read/write mode, which allows it to evolve, to specialize in relation to the original image. 
 
 ### Naming convention and id
 
