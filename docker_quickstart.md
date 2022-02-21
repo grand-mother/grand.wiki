@@ -37,7 +37,7 @@ When ```<tag>``` isn't specified the default value is
 latest
 ```
 
-A docker image can be also defined by a ID, and different 'complete name' of Docker image can have the same ID.
+A docker image can be also defined by a ID, and different 'complete name' of Docker image can have the same ID, see example below with tag 'latest' and '0.1' for name 'jcolley/grandlib_eclipse'.
 
 ### List of docker images on my computer
 
@@ -211,11 +211,19 @@ root@34f8924399bd:/home# exit
 Clean commands
 ==============
 
-Start to clean containers and after docker images.
+Start to clean containers and after docker images else deletion request is rejected because image is linked with existing container.
 
 
 Containers
 ----------
 
+```
+docker rm <CONTAINER ID>
+```
 Images
 ------
+
+
+```
+docker rmI <IMAGE ID>
+```
