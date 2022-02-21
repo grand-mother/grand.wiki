@@ -107,9 +107,10 @@ docker pull jcolley/grandlib_release:latest
 Interactive session with GRANDLIB container
 =======================================
 
-Given by
+By default , GRANDLIB image start with shell bash, so just ```-it``` option
 
 ```
+docker run -it jcolley/grandlib_release
 ```
 
 
