@@ -11,6 +11,8 @@ You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](
 singularity build grandlib_release.sif docker://jcolley/grandlib_release
 ```
 
+A specific documentation for users is available [here](https://grand-mother.github.io/grand-docs/).
+
 Developers
 ===========
 
