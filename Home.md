@@ -18,7 +18,7 @@ To enable correctly graphics you can the follow tutorial configuration:
 
 A specific documentation for GRANDLIB users is available [here](https://grand-mother.github.io/grand-docs/).
 
-Use a GRANDLIB in data center
+Use a GRANDLIB release in computing center
 -----------------------------
 
 For production in data center, you can create from Docker image a [Singularity](https://sylabs.io/guides/latest/user-guide/) image with this command:
