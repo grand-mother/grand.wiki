@@ -8,8 +8,8 @@ Users
 
 You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). To enable correctly graphics you can the follow tutorial configuration:
 * [Graphic configuration for Docker under Linux](docker_graphics_linux)
-* [Graphic configuration for Docker under Windows 10](/docker_graphics_windows)
-* [Graphic configuration for Docker under MacOS](/docker_graphics_macos)
+* [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
+* [Graphic configuration for Docker under MacOS](docker_graphics_macos)
 
 
 For production in data center, you can create from docker image a singularity image with this command:
