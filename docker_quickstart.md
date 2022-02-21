@@ -225,5 +225,5 @@ Images
 
 
 ```
-docker rmI <IMAGE ID>
+docker rmi <IMAGE ID>
 ```
