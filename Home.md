@@ -6,6 +6,9 @@ Constraints to use GRANDLIB
 Users
 =====
 
+Use a GRANDLIB release
+----------------------
+
 You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
 To enable correctly graphics you can the follow tutorial configuration:
 * [Graphic configuration for Docker under Linux](docker_graphics_linux)
@@ -14,6 +17,9 @@ To enable correctly graphics you can the follow tutorial configuration:
 
 
 A specific documentation for GRANDLIB users is available [here](https://grand-mother.github.io/grand-docs/).
+
+Use a GRANDLIB in data center
+-----------------------------
 
 For production in data center, you can create from Docker image a [Singularity](https://sylabs.io/guides/latest/user-guide/) image with this command:
 ```
