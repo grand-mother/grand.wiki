@@ -83,7 +83,6 @@ CONTAINER ID   IMAGE                  COMMAND                  CREATED        ST
 854ff1525f20   grandlib_eclipse       "/bin/bash"              2 weeks ago    Exited (0) 2 weeks ago                                               eclipse
 1321207dae88   grandlib_dev_eclipse   "/bin/bash"              2 weeks ago    Exited (0) 2 weeks ago                                               eclipse_gd
 e6e93e602f5a   sonarqube:lts          "bin/run.sh bin/sona…"   4 months ago   Up 4 seconds             0.0.0.0:9000->9000/tcp, :::9000->9000/tcp   sonarqube
-
 ```
 
 ### Run/start a container from image
@@ -118,7 +117,6 @@ root@b9f1a9f0f700:/home# pwd
 /home
 root@b9f1a9f0f700:/home# exit
 jcolley:~$ 
-
 ```
 
 The default working directory is ```/home```. A another way to exit container is crtl+d
