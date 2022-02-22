@@ -85,6 +85,14 @@ All developers have a personal project in [GRAND SonarQube server](https://sonar
 Development cycle
 -----------------
 
+For each new feature:
+* create a git branch from dev branch
+* develop feature in this branch
+* develop test associated to the feature
+* check code quality with local tools and SonarQube server
+* update your branch with current dev branch and solve conflict
+* create a Merge Request in GitHub
+* code review and check by other developer before merging
 
 Administrators
 ==============
