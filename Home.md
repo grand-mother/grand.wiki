@@ -78,9 +78,9 @@ Quality tools are available in package in quality directory:
 * mypy
 * black
 
-see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md)
-All users have a personal project in SonarQube server associated to last branch pushed on github to improve the code quality.
-SonarQube server for grand project is available [here](https://sonarqube.grand.in2p3.fr/sessions/new?return_to=%2F).
+see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md). In Docker image quality tools are already installed.
+
+All users have a personal project in [GRAND SonarQube server](https://sonarqube.grand.in2p3.fr/sessions/new?return_to=%2F) associated to last branch pushed on github to improve the code quality.
 
 Development cycle
 -----------------
