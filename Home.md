@@ -73,10 +73,10 @@ Code quality
 ------------
 
 Quality tools are available in package in quality directory:
-* pylint
-* coverage.py
-* mypy
-* black
+* pylint (Static analysis, python rule and PEP8)
+* coverage.py (Dynamic analysis of code from test case)
+* mypy (Static analysis for optional typing)
+* black (Code formatter)
 
 see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md). In Docker image quality tools are already installed.
 
