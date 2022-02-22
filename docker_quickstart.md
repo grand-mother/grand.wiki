@@ -1,4 +1,5 @@
 We present here the basic concept and command/options to use Docker for GRANDLIB, we need:
+* Some Docker concepts 
 * Retrieve a GRANDLIB Docker image
 * Run a GRANDLIB container
 * Re-used a container
