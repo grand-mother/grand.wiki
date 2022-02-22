@@ -86,7 +86,7 @@ Development cycle
 -----------------
 
 Naming/use convention branch:
-* master : last stable version used for release
+* master : last stable version used for release, protected branch developer can't commit directly
 * dev : most stable branch with new features incomming
 * dev_my_feature :developer branch in charge of development of new feature "my_feature"
 
