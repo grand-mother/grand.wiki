@@ -96,8 +96,14 @@ For each new feature:
 * develop test associated to the feature
 * check code quality with local tools and SonarQube server
 * update your branch with current dev branch and solve conflict
-* create a Merge Request in GitHub
+* create a Pull Request in GitHub
 * code review and check by other developer before merging in dev branch
+
+Bug:
+* Each bug must be identified by a issue with clean explanation and context 
+* Solve bug "foo" in dedicaded branch dev_bug_foo
+* Follow same development cycle as feature
+
 
 Administrators
 ==============
