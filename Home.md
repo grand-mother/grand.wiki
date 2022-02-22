@@ -26,7 +26,7 @@ For production in computer center, most of them use [Singularity](https://sylabs
 singularity build grandlib_release.sif docker://jcolley/grandlib_release
 ```
 
-You can find an example of Singularity use with bacth system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html#submitting-a-job-into-a-container).
+You can find an example of Singularity use with batch system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html#submitting-a-job-into-a-container).
 
 
 Developers
