@@ -204,6 +204,14 @@ root@34f8924399bd:/home# exit
 ```
 
 
+Enable graphics
+===============
+
+To enable correctly graphics you can review the following tutorials:
+* [Graphic configuration for Docker under Linux](docker_graphics_linux)
+* [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
+* [Graphic configuration for Docker under MacOS](docker_graphics_macos)
+
 
 
 Clean commands
