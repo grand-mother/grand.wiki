@@ -69,6 +69,23 @@ With professional version, you can use docker image as environment definition, s
 
 to do
 
+Code quality
+------------
+
+Quality tools are available in package in quality directory:
+* pylint
+* coverage.py
+* mypy
+* black
+
+see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md)
+All users have a personal project in SonarQube server associated to last branch pushed on github to improve the code quality.
+SonarQube server for grand project is available [here](https://sonarqube.grand.in2p3.fr/sessions/new?return_to=%2F).
+
+Development cycle
+-----------------
+
+
 Administrators
 ==============
 
