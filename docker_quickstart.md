@@ -56,7 +56,6 @@ REPOSITORY                 TAG                   IMAGE ID       CREATED        S
 jcolley/grandlib_eclipse   0.1                   159bfcba4463   2 weeks ago    3.11GB
 jcolley/grandlib_eclipse   latest                159bfcba4463   2 weeks ago    3.11GB
 grandlib_eclipse           latest                539braba7865   2 weeks ago    3.45GB
-
 ```
 
 Containers
