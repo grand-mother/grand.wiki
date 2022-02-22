@@ -21,7 +21,7 @@ A specific documentation for GRANDLIB users is available [here](https://grand-mo
 Use a GRANDLIB release in computing center
 -----------------------------
 
-For production in computer center, most of them use Singularity instead Docker. So you can create from Docker image a [Singularity](https://sylabs.io/guides/latest/user-guide/) image with this command:
+For production in computer center, most of them use [Singularity](https://sylabs.io/guides/latest/user-guide/) instead Docker. So you can create from Docker image a Singularity image with this command:
 ```
 singularity build grandlib_release.sif docker://jcolley/grandlib_release
 ```
