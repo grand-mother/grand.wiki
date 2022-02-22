@@ -50,7 +50,7 @@ $ git config --local user.email <mail defined in github>
 Development environment
 -----------------------
 
-A docker image with [GRANDLIB environment](https://hub.docker.com/r/jcolley/grandlib_dev/tags) is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v```, see basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
+A docker image with [GRANDLIB environment](https://hub.docker.com/r/jcolley/grandlib_dev/tags) is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v``` to access to your data or sources, see basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
 
 
 Integrated Development Environment and Docker
