@@ -35,9 +35,9 @@ Developers
 Minimal configuration for git/github
 -------------------
 
-* How define your token github for quality tool
+* How define your token github for continuous integration (CI)
 
-The github tokens can be generated with different rights, you must select **workflow** in (setting/developer setting/Personal accs token/generate new token). **Otherwise the CI isn't executed, quality report isn't generated and isn't send to SonarQube server.**
+The github tokens can be generated with different rights, you must select **workflow** in (setting/developer setting/Personal accs token/generate new token). **Otherwise the CI isn't executed, quality report isn't generated and isn't sent to SonarQube server.**
 
 
 * How define user and mail in your commit and push
@@ -53,7 +53,7 @@ Development environment
 A docker image with [GRANDLIB environment](https://hub.docker.com/r/jcolley/grandlib_dev/tags) is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v```, see basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
 
 
-IDE and Docker
+Integrated Development Environment and Docker
 --------------
 
 ### Eclipse
