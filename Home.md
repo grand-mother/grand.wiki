@@ -45,6 +45,7 @@ The github tokens can be generated with different rights, you must select **work
 You must define the email associated with your git account before pushing with this command
 ```
 $ git config --local user.email <mail defined in github>
+$ git config --local user.name <user name defined in github>
 ```
 
 Development environment
