@@ -82,6 +82,24 @@ see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme
 
 All developers have a personal project in [GRAND SonarQube server](https://sonarqube.grand.in2p3.fr/sessions/new?return_to=%2F) associated to last branch pushed on github to improve the code quality.
 
+
+Application Program Interface (API) documentation
+-----------------------------------------
+
+Actually, you generate API documentation with Doxygen. Doxygen is installed in docker image, so just do 
+```
+make
+```
+inside container in directory 
+```
+grand/docs/apidoc-only/doxygen-rtd
+```
+of grand git package, HTML result in 
+```
+grand/docs/apidoc-only/doxygen-rtd/html
+```
+open it with your web navigator.
+
 Development cycle
 -----------------
 
