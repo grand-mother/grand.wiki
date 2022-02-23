@@ -98,7 +98,7 @@ of grand git package, HTML result in
 ```
 grand/docs/apidoc-only/doxygen-rtd/html
 ```
-open it with your local web navigator, used ```-v``` option of ```docker run``` to share your local directory.
+open it with your local web navigator, used ```-v``` option of ```docker run``` to share a local directory.
 
 Development cycle
 -----------------
