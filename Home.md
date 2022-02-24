@@ -77,10 +77,10 @@ The quality of the code is applicable in priority on the new development.
 ### Quality tools
 
 Quality tools are available in package in quality directory:
-* pylint (Static analysis, python rule and PEP8)
-* coverage.py (Dynamic analysis of code from test case)
-* mypy (Static analysis for optional typing)
-* black (Code formatter)
+* [pylint](https://pylint.pycqa.org/en/latest/) (Static analysis, python rule and PEP8)
+* [coverage.py](https://coverage.readthedocs.io/en/stable/) (Dynamic analysis of code from test case)
+* [mypy](http://mypy-lang.org/) (Static analysis for optional typing)
+* [black](https://black.readthedocs.io/en/stable/) (Code formatter)
 
 see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md). In Docker image quality tools are already installed.
 
