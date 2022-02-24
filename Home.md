@@ -113,7 +113,7 @@ open it with your local web navigator, used ```-v``` option of ```docker run``` 
 
 ### Doxygen syntax
 
-* [Reference Doxygen syntax](https://www.doxygen.nl/manual/commands.html#cmdparam)
+* [Reference Doxygen syntax](https://www.doxygen.nl/manual/commands.html)
 
 * **Warning**: for python add **!** after the open characters of the docstring to enable Doxygen parser
 ```
