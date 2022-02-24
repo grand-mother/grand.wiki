@@ -93,9 +93,11 @@ All developers have a personal project in [GRAND SonarQube server](https://sonar
 Application Program Interface (API) documentation
 -----------------------------------------
 
+Actually, you can generate API documentation with Doxygen. 
+
 ### Create Doxygen documentation
 
-Actually, you can generate API documentation with Doxygen. Doxygen is installed in docker image, so just do 
+Doxygen is installed in docker image, so just do 
 ```
 make
 ```
