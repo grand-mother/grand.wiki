@@ -77,10 +77,10 @@ The quality of the code is applicable in priority on the new development.
 ### Quality tools
 
 Quality tools are available in package in quality directory:
-* [pylint](https://pylint.pycqa.org/en/latest/) (Static analysis, python rule and PEP8)
-* [coverage.py](https://coverage.readthedocs.io/en/stable/) (Dynamic analysis of code from test case)
-* [mypy](http://mypy-lang.org/) (Static analysis for optional typing)
-* [black](https://black.readthedocs.io/en/stable/) (Code formatter)
+* [pylint](https://pylint.pycqa.org/en/latest/) (static analysis, python rule and PEP8)
+* [coverage.py](https://coverage.readthedocs.io/en/stable/) (dynamic analysis of code from test case)
+* [mypy](http://mypy-lang.org/) (static analysis for optional typing)
+* [black](https://black.readthedocs.io/en/stable/) (code formatter)
 
 see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md). In Docker image quality tools are already installed.
 
@@ -140,20 +140,20 @@ Example
 Development cycle
 -----------------
 
-Naming/use convention branch:
+Naming/use convention git branch:
 * master : last stable version used for release, protected branch developer can't commit directly
 * dev : most stable branch with new features incomming
-* dev_my_feature :developer branch in charge of development of new feature "my_feature"
+* dev_feature : developer branch in charge of development of new feature "_feature"
 
 For each new feature:
-* create a git branch from dev branch
-* develop feature in this branch
-* develop test associated to the feature
-* apply code formatter black
-* check code quality with local tools and SonarQube server
-* update your branch with current dev branch and solve conflict
-* create a Pull Request in GitHub
-* code review and check by other developer before merging in dev branch
+* Create a git branch from dev branch
+* Develop feature in this branch
+* Develop test associated to the feature
+* Apply code formatter black
+* Check code quality with local tools and SonarQube server
+* Update your branch with current dev branch and solve conflict
+* Create a Pull Request in GitHub
+* Code review and check by other developer before merging in dev branch
 
 Bug:
 * Each bug must be identified by a issue with clean explanation and context 
