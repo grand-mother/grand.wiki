@@ -88,9 +88,8 @@ All developers have a personal project in [GRAND SonarQube server](https://sonar
 
 ### Quality gates
 
-Quality gate are defined in [GRAND SonarQube server Quality  Gate](https://sonarqube.grand.in2p3.fr/quality_gates/show/AX53mdthE33IDDnjQoEs). 
-4 level is defined (low, medium, hight, prod), the difference are mainly on number of pylint issues thresold. Actually the goal is to reach the Low level.
- 
+4 levels are defined (low, medium, hight, prod), the difference are mainly on number of pylint issues threshold. You can see quality gate definition on [GRAND Quality Gate page](https://sonarqube.grand.in2p3.fr/quality_gates/show/AX53mdthE33IDDnjQoEs), the actual quality gate applied is tagged **DEFAULT**.
+
 Application Program Interface (API) documentation
 -----------------------------------------
 
