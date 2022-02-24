@@ -72,6 +72,10 @@ to do
 Code quality
 ------------
 
+**The quality of the code is applicable in priority on the new development**.
+
+### Quality tools
+
 Quality tools are available in package in quality directory:
 * pylint (Static analysis, python rule and PEP8)
 * coverage.py (Dynamic analysis of code from test case)
@@ -80,9 +84,13 @@ Quality tools are available in package in quality directory:
 
 see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md). In Docker image quality tools are already installed.
 
-All developers have a personal project in [GRAND SonarQube server](https://sonarqube.grand.in2p3.fr/sessions/new?return_to=%2F) associated to last branch pushed on github to improve the code quality.
+All developers have a personal project in [GRAND SonarQube server](https://sonarqube.grand.in2p3.fr/sessions/new?return_to=%2F) associated to last branch pushed on github to improve the code quality of its own development.
 
+### Quality gates
 
+Quality gate are defined in [GRAND SonarQube server Quality  Gate](https://sonarqube.grand.in2p3.fr/quality_gates/show/AX53mdthE33IDDnjQoEs). 
+4 level is defined (low, medium, hight, prod), the difference are mainly on number of pylint issues thresold. Actually the goal is to reach the Low level.
+ 
 Application Program Interface (API) documentation
 -----------------------------------------
 
