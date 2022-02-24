@@ -120,7 +120,7 @@ open it with your local web navigator, used ```-v``` option of ```docker run``` 
 """
 ```
 
-### Convention of parameter
+### Convention for the parameters
 ```
 @param name_param (type): <[Unit]> short parameter description
 ```
