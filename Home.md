@@ -72,7 +72,7 @@ to do
 Code quality
 ------------
 
-**The quality of the code is applicable in priority on the new development**.
+The quality of the code is applicable in priority on the new development.
 
 ### Quality tools
 
