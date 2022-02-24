@@ -122,7 +122,7 @@ Example
 @param fr_max (float): [Hz] The maximal frequency of the bandpass filter
 ```
 
-### Templates of modules Doxygen documented
+### Templates of modules already Doxygen documented
 
 * [manage_log](https://github.com/grand-mother/grand/blob/master/grand/manage_log.py)
 * [signal_processing](https://github.com/grand-mother/grand/blob/master/grand/extras/signal_processing.py)
