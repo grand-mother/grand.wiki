@@ -86,6 +86,8 @@ All developers have a personal project in [GRAND SonarQube server](https://sonar
 Application Program Interface (API) documentation
 -----------------------------------------
 
+# Create Doxygen documentation
+
 Actually, you can generate API documentation with Doxygen. Doxygen is installed in docker image, so just do 
 ```
 make
@@ -99,6 +101,22 @@ of grand git package, HTML result in
 grand/docs/apidoc-only/doxygen-rtd/html
 ```
 open it with your local web navigator, used ```-v``` option of ```docker run``` to share a local directory.
+
+# Template of modules Doxygen docuemented
+
+* [manage_log](https://github.com/grand-mother/grand/blob/master/grand/manage_log.py)
+* [signal_processing](https://github.com/grand-mother/grand/blob/master/grand/extras/signal_processing.py)
+
+**Convention of parameter documentation**:
+```
+@param name_param (type): <[Unit]> short parameter description
+```
+
+Example
+```
+@param fr_max (float): [Hz] The maximal frequency of the bandpass filter
+```
+
 
 Development cycle
 -----------------
