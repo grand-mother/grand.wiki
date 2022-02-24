@@ -104,18 +104,15 @@ open it with your local web navigator, used ```-v``` option of ```docker run``` 
 
 ### Doxygen syntax
 
-* **Warning** add **!** after open characters docstring to enable Doxygen parser
+* [Reference Doxygen syntax](https://www.doxygen.nl/manual/commands.html#cmdparam)
+
+* **Warning**: for python add **!** after the open characters of the docstring to enable Doxygen parser
 ```
 """!
 """
 ```
 
-### Template of modules Doxygen documented
-
-* [manage_log](https://github.com/grand-mother/grand/blob/master/grand/manage_log.py)
-* [signal_processing](https://github.com/grand-mother/grand/blob/master/grand/extras/signal_processing.py)
-
-**Convention of parameter documentation**:
+### Convention of parameter
 ```
 @param name_param (type): <[Unit]> short parameter description
 ```
@@ -124,6 +121,11 @@ Example
 ```
 @param fr_max (float): [Hz] The maximal frequency of the bandpass filter
 ```
+
+### Templates of modules Doxygen documented
+
+* [manage_log](https://github.com/grand-mother/grand/blob/master/grand/manage_log.py)
+* [signal_processing](https://github.com/grand-mother/grand/blob/master/grand/extras/signal_processing.py)
 
 
 Development cycle
