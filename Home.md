@@ -141,13 +141,13 @@ Example
 * [signal_processing](https://github.com/grand-mother/grand/blob/master/grand/extras/signal_processing.py)
 
 
-Development cycle
+Development cycle proposal
 -----------------
 
 Naming/use convention git branch:
 * master : last stable version used for release, protected branch developer can't commit directly
-* dev : most stable branch with new features incomming
-* dev_feature : developer branch in charge of development of new feature "_feature"
+* dev : most stable branch with new features foo_feat incomming
+* dev_foo_feat : developer branch in charge of development of new feature foo_feat
 
 For each new feature:
 * Create a git branch from dev branch
@@ -160,7 +160,7 @@ For each new feature:
 * Code review and check by other developer before merging in dev branch
 
 Bug:
-* Each bug must be identified by a issue with clean explanation and context 
+* Each bug must be identified by a issue in GitHub with clean explanation to reproduce it 
 * Solve bug "foo" in dedicaded branch dev_bug_foo
 * Follow same development cycle as feature
 
