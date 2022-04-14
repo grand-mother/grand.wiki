@@ -1,4 +1,4 @@
-# Docker option to enable graphic on linux
+# Docker options to enable graphic on linux
 
 ## Solution 1
 
