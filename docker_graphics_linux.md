@@ -28,7 +28,7 @@ xhost -
 ```
 
 Tested on :
-* ???
+* ubuntu 20.04
 
 Reference:
 * https://leimao.github.io/blog/Docker-Container-GUI-Display/
