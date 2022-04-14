@@ -37,7 +37,7 @@ Minimal configuration for git/github
 
 * How define your token github for continuous integration (CI)
 
-The github tokens can be generated with different rights, you must select **workflow** in (setting/developer setting/Personal accs token/generate new token). **Otherwise the CI isn't executed, quality report isn't generated and isn't sent to SonarQube server.**
+The github tokens can be generated with different rights, you must select **workflow** in (setting/developer setting (last line left column)/Personal accs token/generate new token). **Otherwise the CI isn't executed, quality report isn't generated and isn't sent to SonarQube server.**
 
 ![token_SQ](https://user-images.githubusercontent.com/6067228/163419220-0f3db7e6-2886-4432-8241-10b0569da626.png)
 
