@@ -84,7 +84,11 @@ Quality tools are available in package in quality directory:
 
 see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md). In Docker image quality tools are already installed.
 
+### SonarQube and continuous integration
+
 All developers have a personal project in [GRAND SonarQube server](https://sonarqube.grand.in2p3.fr/sessions/new?return_to=%2F) associated to last branch pushed on github to improve the code quality of its own development.
+
+![CI_GRAND](https://user-images.githubusercontent.com/6067228/163416711-b722be65-5ae6-4e0e-97ad-5e00581fd106.png)
 
 ### Quality gates
 
