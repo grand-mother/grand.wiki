@@ -1,11 +1,21 @@
-Reference
-=========
+h1. Docker option to enable graphic on linux
 
-* https://medium.com/@SaravSun/running-gui-applications-inside-docker-containers-83d65c0db110
-* https://leimao.github.io/blog/Docker-Container-GUI-Display/
+Tested on :
+* ubuntu 20.04
 
-Used this option with docker run: 
+```
+--env="DISPLAY" --volume="$HOME/.Xauthority:/root/.Xauthority:rw"
+```
+
+Other method:
+
 ```
 xhost +
 docker run -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix
 ```
+
+h1 Reference
+
+* https://medium.com/@SaravSun/running-gui-applications-inside-docker-containers-83d65c0db110
+* https://leimao.github.io/blog/Docker-Container-GUI-Display/
+
