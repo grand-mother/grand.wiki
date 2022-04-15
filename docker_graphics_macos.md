@@ -1,4 +1,16 @@
-# 
+# MacOS configuration to enable graphics of Docker of linux image
+
+* XQuartz installation
+* restart computer
+* Install Docker with your CPU version
+* In docker/setting/preferences add more memory
+* restart docker
+* retrieve your <IP> address with : ifconfig en0
+* Option for docker run
+```
+-e DISPLAY=<IP>:0
+```
+ 
 
 # Reference 
 
