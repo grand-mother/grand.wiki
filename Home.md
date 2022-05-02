@@ -50,6 +50,8 @@ You must define the email associated with your git account before pushing. In th
 $ git config --local user.email <mail defined in github>
 $ git config --local user.name <user name defined in github>
 ```
+If you have only one git account, you can use `--global` option instead `--local`.
+
 
 Development environment
 -----------------------
