@@ -99,7 +99,7 @@ else you must use two commands
 Pull a GRANDLIB image from DockerHub
 ==================================
 
-You can find [here](https://hub.docker.com/) different docker images of GRANDLIB.  No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal, example:
+You can find [here](https://hub.docker.com/u/jcolley) different docker images of GRANDLIB.  No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal, example:
 
 ```
 docker pull jcolley/grandlib_release:latest
