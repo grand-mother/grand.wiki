@@ -119,7 +119,7 @@ Interactive session with GRANDLIB container
 By default , GRANDLIB image start with shell bash, so just ```-it``` option
 
 ```
-jcolley:~$ docker run -it jcolley/grandlib_eclipse
+jcolley:~$ docker run -it jcolley/grandlib_release
 root@b9f1a9f0f700:/home# pwd
 /home
 root@b9f1a9f0f700:/home# exit
