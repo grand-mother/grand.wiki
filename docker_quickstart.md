@@ -103,7 +103,7 @@ Find in [GRANDLIB dockerhub](https://hub.docker.com/u/jcolley) different docker 
 * grandlib_dev : contents GRANDLIB environment  without sources
 * grandlib_release : contents GRANDLIB environment and an 'official' version of GRANDLIB ready to use
 * grandlib_eclipse : like grandlib_dev with eclipse installed
-* grandlib_ci : contents GRANDLIB env and tools to do continuous integration with GitHub Action
+* grandlib_ci : contents GRANDLIB environment and tools to do continuous integration with GitHub Action
 
 
 No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal, example:
