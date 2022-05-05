@@ -101,7 +101,7 @@ Pull a GRANDLIB image from DockerHub
 
 Find in [GRANDLIB dockerhub](https://hub.docker.com/u/jcolley) different docker images:
 * grandlib_dev : contents GRANDLIB environment  without sources
-* grandlib_release : contents GRANDLIB eenvironment and an 'official' version of GRANDLIB ready to use
+* grandlib_release : contents GRANDLIB environment and an 'official' version of GRANDLIB ready to use
 * grandlib_eclipse : like grandlib_dev with eclipse installed
 * grandlib_ci : contents GRANDLIB env and tools to do continuous integration with GitHub Action
 
