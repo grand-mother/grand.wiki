@@ -88,6 +88,53 @@ Development environment
 
 A docker image with [GRANDLIB environment](https://hub.docker.com/r/grandlib/dev/tags) is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v``` to access to your data or sources, see basic tutorial to use [docker for GRANDLIB](docker_quickstart).
 
+Jupyter notebook and Docker
+--------------
+
+You can use Jupyter notebook with grandlib/dev docker image, you must just initialize correctly the grand environment before launch Jupyter like in grandlib/release case with your local version of grandlib package.
+
+Example with a shared volume
+
+```
+$ docker run -p 8888:8888 -it --rm -v `pwd`:/home grandlib_dev
+root@58788b7dc04e:/home# 
+root@dc6f5b78ef35:/home# cd grand
+root@dc6f5b78ef35:/home/grand# . env/setup.sh 
+et var GRAND_ROOT=/home/grand
+==============================
+update PATH with grand quality
+==============================
+update PYTHONPATH with grand source
+==============================
+Install external lib gull and turtle
+====================================
+CLONE    turtle
+MAKE     libturtle.so
+src/turtle/io/asc.c: In function ‘asc_read’:
+src/turtle/io/asc.c:146:17: warning: ignoring return value of ‘fscanf’, declared with attribute warn_unused_result [-Wunused-result]
+  146 |                 fscanf(asc->fid, "%lf", &d);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+CLONE    gull
+MAKE     libgull.so
+INSTALL  turtle.h
+INSTALL  gull.h
+PYTHON   _core.abi3.so
+root@58788b7dc04e:/opt/grandlib/grand# grand_jupyter 
+[I 14:17:35.829 NotebookApp] Writing notebook server cookie secret to /root/.local/share/jupyter/runtime/notebook_cookie_secret
+[I 14:17:36.012 NotebookApp] Serving notebooks from local directory: /opt/grandlib/grand
+[I 14:17:36.012 NotebookApp] Jupyter Notebook 6.4.11 is running at:
+[I 14:17:36.012 NotebookApp] http://58788b7dc04e:8888/?token=37f74751591b90d46de412a7565f23f1d6ddb1373519b4b0
+[I 14:17:36.012 NotebookApp]  or http://127.0.0.1:8888/?token=37f74751591b90d46de412a7565f23f1d6ddb1373519b4b0
+[I 14:17:36.012 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 14:17:36.015 NotebookApp] 
+    
+    To access the notebook, open this file in a browser:
+        file:///root/.local/share/jupyter/runtime/nbserver-13-open.html
+    Or copy and paste one of these URLs:
+        http://58788b7dc04e:8888/?token=37f74751591b90d46de412a7565f23f1d6ddb1373519b4b0
+     or http://127.0.0.1:8888/?token=37f74751591b90d46de412a7565f23f1d6ddb1373519b4b0
+```
+
 
 Integrated Development Environment and Docker
 --------------
