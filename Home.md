@@ -127,7 +127,7 @@ MAKE     libgull.so
 INSTALL  turtle.h
 INSTALL  gull.h
 PYTHON   _core.abi3.so
-root@58788b7dc04e:/opt/grandlib/grand# grand_jupyter 
+root@dc6f5b78ef35:/home/grand# grand_jupyter 
 [I 14:17:35.829 NotebookApp] Writing notebook server cookie secret to /root/.local/share/jupyter/runtime/notebook_cookie_secret
 [I 14:17:36.012 NotebookApp] Serving notebooks from local directory: /opt/grandlib/grand
 [I 14:17:36.012 NotebookApp] Jupyter Notebook 6.4.11 is running at:
