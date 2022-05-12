@@ -99,6 +99,8 @@ Example with a shared volume
 $ docker run -p 8888:8888 -it --rm -v `pwd`:/home grandlib/dev
 root@58788b7dc04e:/home# 
 root@dc6f5b78ef35:/home# cd grand
+root@dc6f5b78ef35:/home/grand# ls
+bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  README.rst  src tests  wheel
 root@dc6f5b78ef35:/home/grand# . env/setup.sh 
 et var GRAND_ROOT=/home/grand
 ==============================
