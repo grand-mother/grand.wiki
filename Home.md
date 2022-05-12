@@ -91,7 +91,7 @@ A docker image with [GRANDLIB environment](https://hub.docker.com/r/grandlib/dev
 Jupyter notebook and Docker
 --------------
 
-Like for grandlib/dev docker image case, you can use Jupyter notebook with grandlib/dev docker image, you must just initialize correctly the grand environment before launch Jupyter like in grandlib/release case with your local version of grandlib package.
+Like for [grandlib/release docker image case](https://github.com/grand-mother/grand/wiki#with-jupyter-notebook), you can use Jupyter notebook with grandlib/dev docker image, you must just initialize correctly the grand environment before launch Jupyter like in grandlib/release case with your local version of grandlib package.
 
 Example with a shared volume
 
