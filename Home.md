@@ -96,7 +96,7 @@ Like for [grandlib/release docker image case](https://github.com/grand-mother/gr
 Example with a shared volume
 
 ```
-$ docker run -p 8888:8888 -it --rm -v `pwd`:/home grandlib_dev
+$ docker run -p 8888:8888 -it --rm -v `pwd`:/home grandlib/dev
 root@58788b7dc04e:/home# 
 root@dc6f5b78ef35:/home# cd grand
 root@dc6f5b78ef35:/home/grand# . env/setup.sh 
