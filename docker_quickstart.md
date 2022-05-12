@@ -99,17 +99,15 @@ else you must use two commands
 Pull a GRANDLIB image from DockerHub
 ==================================
 
-Find in [GRANDLIB dockerhub](https://hub.docker.com/u/jcolley) different docker images:
-* grandlib_dev : contents GRANDLIB environment  without sources
-* grandlib_release : contents GRANDLIB environment and an 'official' version of GRANDLIB ready to use
-* grandlib_eclipse : like grandlib_dev with eclipse installed
-* grandlib_ci : contents GRANDLIB environment and tools to do continuous integration with GitHub Action
+Find in [GRANDLIB dockerhub](https://hub.docker.com/u/grandlib) different docker images:
+* dev : contents GRANDLIB environment  without sources
+* release : contents GRANDLIB environment and an 'official' version of GRANDLIB ready to use
 
 
-No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/jcolley/grandlib_release/tags), you can copy and paste it into your terminal, example:
+No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/grandlib/release/tags), you can copy and paste it into your terminal, example:
 
 ```
-docker pull jcolley/grandlib_release:latest
+docker pull grandlib/release
 ```
 
 
@@ -119,7 +117,7 @@ Interactive session with GRANDLIB container
 By default , GRANDLIB image start with shell bash, so just ```-it``` option
 
 ```
-jcolley:~$ docker run -it jcolley/grandlib_release
+jcolley:~$ docker run -it grandlib/release
 root@b9f1a9f0f700:/home# pwd
 /home
 root@b9f1a9f0f700:/home# exit
@@ -144,7 +142,7 @@ drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
 ```
 2. create a container with option ```-v `pwd`:/home/colley``` to link current directory to /home/colley in container and retrieve it in container
 ```
-jcolley$ docker run -it --rm -v `pwd`:/home/colley jcolley/grandlib_release
+jcolley$ docker run -it --rm -v `pwd`:/home/colley grandlib/release
 root@98b14f2a68c9:/home# cd /home/colley
 root@98b14f2a68c9:/home/colley# ls -l
 total 12
@@ -188,7 +186,7 @@ Instead to create and delete (with --rm option) your container each time, you ca
 2. Create in container storage space, like /home a file
 3. Exit container
 ```
-jcolley$ docker run -it --name release_grand -v `pwd`:/home/colley jcolley/grandlib_release
+jcolley$ docker run -it --name release_grand -v `pwd`:/home/colley grandlib/release
 root@34f8924399bd:/home# touch container_release_grand.txt
 root@34f8924399bd:/home# ls -l
 total 4
@@ -201,7 +199,7 @@ exit
 ```
 jcolley$ docker ps -a | grep release_grand
 CONTAINER ID   IMAGE                      COMMAND                  CREATED          STATUS                                     NAMES
-34f8924399bd   jcolley/grandlib_release   "/bin/bash"              51 seconds ago   Exited (0) 11 seconds ago                  release_grand
+34f8924399bd   grandlib/release   "/bin/bash"              51 seconds ago   Exited (0) 11 seconds ago                  release_grand
 ```
 5. Restart it with command ```docker start```
 ```
