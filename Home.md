@@ -93,16 +93,20 @@ Jupyter notebook and Docker
 
 Like for [release docker image case](https://github.com/grand-mother/grand/wiki#with-jupyter-notebook), you can use Jupyter notebook with dev docker image, you must just initialize correctly the grand environment before launch Jupyter  with your local version of grandlib package.
 
-Example with a shared volume
+Example with a shared volume, so we have a grand package in current directory
 
 ```
 $ ls grand
 bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  README.rst  src tests  wheel
 $ docker run -p 8888:8888 -it --rm -v `pwd`:/home grandlib/dev
-root@58788b7dc04e:/home# 
-root@dc6f5b78ef35:/home# cd grand
-root@dc6f5b78ef35:/home/grand# ls
+root@58788b7dc04e:/home# ls grand
 bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  README.rst  src tests  wheel
+```
+
+Now initialize it and launch jupyter
+
+```
+root@dc6f5b78ef35:/home# cd grand
 root@dc6f5b78ef35:/home/grand# . env/setup.sh 
 et var GRAND_ROOT=/home/grand
 ==============================
