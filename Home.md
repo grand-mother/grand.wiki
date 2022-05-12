@@ -19,7 +19,7 @@ You can use Jupyter NoteBook inside docker with your host web navigator. Just :
 * used a specific alias `grand_jupyter` to start jupyter notebook
 * copy/paste in your host web navigator the last URL given by jupyter in standard output
 
-example:
+Example:
 
 ```
 $ docker run -p 8888:8888 -it --rm grandlib/release
@@ -42,7 +42,7 @@ root@58788b7dc04e:/opt/grandlib/grand# grand_jupyter
 
 ### With command line in docker
 
-To enable correctly graphics you can review the following tutorials:
+If your script used some plots, you must enable correctly graphics in docker, you can review the following tutorials:
 * [Graphic configuration for Docker under Linux](docker_graphics_linux)
 * [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
