@@ -9,7 +9,7 @@ Users
 Use a GRANDLIB release
 ----------------------
 
-You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
+You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available. A specific documentation for GRANDLIB users is available [here](https://grand-mother.github.io/grand-docs/).
 
 ### With Jupyter Notebook
 
@@ -47,8 +47,6 @@ If your script used some plots, you must enable correctly graphics in docker, yo
 * [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
 
-
-A specific documentation for GRANDLIB users is available [here](https://grand-mother.github.io/grand-docs/).
 
 Use a GRANDLIB release in computing center
 -----------------------------
