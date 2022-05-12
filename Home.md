@@ -10,6 +10,38 @@ Use a GRANDLIB release
 ----------------------
 
 You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/jcolley/grandlib_release). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available.
+
+### With Jupyter Notebook
+
+You can use Jupyter NoteBook inside docker with your host web navigator. Just : 
+* run docker with `-p 8888:8888` option
+* go to directory where grandlib release is installed : `/opt/grandlib/grand`
+* used a specific alias `grand_jupyter` to start jupyter notebook
+* copy/paste in your host web navigator the last URL given by jupyter in standard output
+
+example:
+
+```
+$ docker run -p 8888:8888 -it --rm grandlib/release
+root@58788b7dc04e:/home# cd /opt/grandlib/grand/  
+root@58788b7dc04e:/opt/grandlib/grand# grand_jupyter 
+[I 14:17:35.829 NotebookApp] Writing notebook server cookie secret to /root/.local/share/jupyter/runtime/notebook_cookie_secret
+[I 14:17:36.012 NotebookApp] Serving notebooks from local directory: /opt/grandlib/grand
+[I 14:17:36.012 NotebookApp] Jupyter Notebook 6.4.11 is running at:
+[I 14:17:36.012 NotebookApp] http://58788b7dc04e:8888/?token=37f74751591b90d46de412a7565f23f1d6ddb1373519b4b0
+[I 14:17:36.012 NotebookApp]  or http://127.0.0.1:8888/?token=37f74751591b90d46de412a7565f23f1d6ddb1373519b4b0
+[I 14:17:36.012 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 14:17:36.015 NotebookApp] 
+    
+    To access the notebook, open this file in a browser:
+        file:///root/.local/share/jupyter/runtime/nbserver-13-open.html
+    Or copy and paste one of these URLs:
+        http://58788b7dc04e:8888/?token=37f74751591b90d46de412a7565f23f1d6ddb1373519b4b0
+     or http://127.0.0.1:8888/?token=37f74751591b90d46de412a7565f23f1d6ddb1373519b4b0
+```
+
+### With command line in docker
+
 To enable correctly graphics you can review the following tutorials:
 * [Graphic configuration for Docker under Linux](docker_graphics_linux)
 * [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
