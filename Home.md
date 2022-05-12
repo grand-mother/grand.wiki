@@ -100,13 +100,12 @@ See dedicated page to use [Eclipse to develop GRANDLIB](docker-eclipse)
 
 With professionnal version of Pycharm on your computer you can use docker to define python interpreter, see [tutorial](https://www.jetbrains.com/help/pycharm/using-docker-as-a-remote-interpreter.html#top)
 
-To use ROOT library a path mapping is necessary, in docker image ROOT is installed in /opt/root/lib directory, you must provide it to PyCharm like this
-
-    Create on your local disk a empty directory my/path/mapping/root
-    In your project PyCharm : File>Settings>Project>Python interpreter>Path Mappings
-        add "Local Path" = my/path/mapping/root and "Remote path"=/opt/root/lib
-    In your project PyCharm : File>Settings>Project>Project Structure> Add Content Root (upper right)
-        In Select Content Root Directory, choice my/path/mapping/root
+To use ROOT library a path mapping is necessary, in docker image ROOT is installed in /opt/root/lib directory, you must provide it to PyCharm like this:
+* Create on your local disk a empty directory my/path/mapping/root
+* In your project PyCharm : File>Settings>Project>Python interpreter>Path Mappings
+   * add "Local Path" = my/path/mapping/root and "Remote path"=/opt/root/lib
+* In your project PyCharm : File>Settings>Project>Project Structure> Add Content Root (upper right)
+   * In Select Content Root Directory, choice my/path/mapping/root
 
 Remark : Pycharm use word Root but it's ROOT library of CERN :-)
 
