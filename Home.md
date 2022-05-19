@@ -96,6 +96,25 @@ root@58788b7dc04e:/home# ls grand
 bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  README.rst  src tests  wheel
 root@dc6f5b78ef35:/home# cd grand
 root@dc6f5b78ef35:/home/grand# source env/setup.sh
+var GRAND_ROOT=/home/grand
+==============================
+update PATH with grand quality
+==============================
+update PYTHONPATH with grand source
+==============================
+Install external lib gull and turtle
+====================================
+CLONE    turtle
+MAKE     libturtle.so
+src/turtle/io/asc.c: In function ‘asc_read’:
+src/turtle/io/asc.c:146:17: warning: ignoring return value of ‘fscanf’, declared with attribute warn_unused_result [-Wunused-result]
+  146 |                 fscanf(asc->fid, "%lf", &d);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+CLONE    gull
+MAKE     libgull.so
+INSTALL  turtle.h
+INSTALL  gull.h
+PYTHON   _core.abi3.so
 ```
 
 Jupyter notebook and Docker
@@ -118,25 +137,8 @@ Now initialize it and launch jupyter
 ```
 root@dc6f5b78ef35:/home# cd grand
 root@dc6f5b78ef35:/home/grand# . env/setup.sh 
-et var GRAND_ROOT=/home/grand
-==============================
-update PATH with grand quality
-==============================
-update PYTHONPATH with grand source
-==============================
-Install external lib gull and turtle
-====================================
-CLONE    turtle
-MAKE     libturtle.so
-src/turtle/io/asc.c: In function ‘asc_read’:
-src/turtle/io/asc.c:146:17: warning: ignoring return value of ‘fscanf’, declared with attribute warn_unused_result [-Wunused-result]
-  146 |                 fscanf(asc->fid, "%lf", &d);
-      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
-CLONE    gull
-MAKE     libgull.so
-INSTALL  turtle.h
-INSTALL  gull.h
-PYTHON   _core.abi3.so
+...
+etc
 root@dc6f5b78ef35:/home/grand# grand_jupyter 
 [I 14:17:35.829 NotebookApp] Writing notebook server cookie secret to /root/.local/share/jupyter/runtime/notebook_cookie_secret
 [I 14:17:36.012 NotebookApp] Serving notebooks from local directory: /opt/grandlib/grand
