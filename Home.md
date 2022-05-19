@@ -106,15 +106,12 @@ Install external lib gull and turtle
 ====================================
 CLONE    turtle
 MAKE     libturtle.so
-src/turtle/io/asc.c: In function ‘asc_read’:
-src/turtle/io/asc.c:146:17: warning: ignoring return value of ‘fscanf’, declared with attribute warn_unused_result [-Wunused-result]
-  146 |                 fscanf(asc->fid, "%lf", &d);
-      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
 CLONE    gull
 MAKE     libgull.so
 INSTALL  turtle.h
 INSTALL  gull.h
 PYTHON   _core.abi3.so
+root@dc6f5b78ef35:/home/grand#
 ```
 
 Jupyter notebook and Docker
