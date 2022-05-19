@@ -88,11 +88,15 @@ Development environment
 
 A docker image with [GRANDLIB environment](https://hub.docker.com/r/grandlib/dev/tags) is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v``` to access to your data or sources, see basic tutorial to use [docker for GRANDLIB](docker_quickstart).
 
-**Remeber to initialize your grand library with:**
+**Remerber to initialize your grand library before use it** 
 
-`source env/setup.sh`
+```
+$ docker run -it --rm -v `pwd`:/home grandlib/dev
+root@58788b7dc04e:/home# ls grand
+bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  README.rst  src tests  wheel
+root@dc6f5b78ef35:/home/grand# source env/setup.sh
+```
 
-in root of grand package (where you have 'env' directory )
 
 
 
