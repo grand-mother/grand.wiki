@@ -88,6 +88,14 @@ Development environment
 
 A docker image with [GRANDLIB environment](https://hub.docker.com/r/grandlib/dev/tags) is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v``` to access to your data or sources, see basic tutorial to use [docker for GRANDLIB](docker_quickstart).
 
+**Remeber to initialize your grand library with:**
+
+`source env/setup.sh`
+
+in root of grand package (where you have 'env' directory )
+
+
+
 Jupyter notebook and Docker
 --------------
 
