@@ -74,7 +74,7 @@ Given by
 docker ps -a 
 ```
 
-used ```-a``` for all, else return only the running container list 
+used ```-a``` for all, otherwise only the running container list is returned.
 
 Example of response
 ```
