@@ -65,7 +65,7 @@ A container is created from a Docker image and a set of parameters. A container 
 
 ### Naming convention
 
-Containers isn't versioned and has a 'simple' name. You can choose it at creation. Otherwise docker will create it for you with random words.
+Containers aren't versioned and has a 'simple' name. You can choose it at creation. Otherwise docker will create it for you with random words.
 
 ### List of docker containers on my computer
 
