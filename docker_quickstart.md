@@ -1,16 +1,16 @@
-We present here the basic concepts and command/options to use Docker for GRANDLIB, we need:
+We present here the basic concepts and command/options to use GRANDLIB with Docker. We will detail the following:
 * Some Docker concepts 
 * Retrieve a GRANDLIB Docker image
 * Run a GRANDLIB container
-* Re-used a container
-* Enable graphics to plot figure for example
+* Re-use a container
+* Enable graphics (to plot figure for example)
 * Some clean commands
 
 
 Docker images and containers
 ===========================
 
-Docker is a solution of [virtualization](https://en.wikipedia.org/wiki/OS-level_virtualization) which has the particularity of being available on the 3 most used operating systems (Linux, Windows, MacOS), which makes it a simple solution for a large distributing applications and software libraries
+Docker is a solution of [virtualization](https://en.wikipedia.org/wiki/OS-level_virtualization) which has the particularity of being available on the 3 most used operating systems (Linux, Windows, MacOS). It makes Docker a simple solution for a large distribution of applications and software libraries.
 
 Reference
 ---------
@@ -32,7 +32,7 @@ A Docker image is a read-only template used to build containers. Images are used
 
 ### Naming convention and ID
 
-The docker image is defined by a name and a tag, so the 'complete name' of Docker image is:
+The docker image is defined by a name and a tag, so the 'complete name' of a Docker image is:
 ```
 <name image>:<tag>
 ```
@@ -41,7 +41,7 @@ When ```<tag>``` isn't specified the default value is
 latest
 ```
 
-A docker image can be also defined by a ID, and different 'complete name' of Docker image can have the same ID, see example below with tag 'latest' and '0.1' for name 'jcolley/grandlib_eclipse'.
+A docker image can be also defined by an ID, and different 'complete name' of Docker image can have a same ID. See an example below with tag 'latest' and '0.1' for name 'jcolley/grandlib_eclipse'.
 
 ### List of docker images on my computer
 
@@ -61,11 +61,11 @@ grandlib_eclipse           latest                539braba7865   2 weeks ago    3
 Containers
 ----------
 
-A container is created from Docker image and a set of parameters. A container is a runnable instance of an Docker image. You can have you multiple containers from the same image. A container has his own storage space in read/write mode, which allows it to evolve, to specialize in relation to the original image. 
+A container is created from a Docker image and a set of parameters. A container is a runable instance of a Docker image. There can be multiple containers from the same image. A container has its own storage space in read/write mode, which allows it to evolve from the original image. 
 
 ### Naming convention
 
-Containers isn't versioned and has a 'simple' name. You can choice it at creation else docker create it for you with random words.
+Containers isn't versioned and has a 'simple' name. You can choose it at creation. Otherwise docker will create it for you with random words.
 
 ### List of docker containers on my computer
 
@@ -114,7 +114,7 @@ docker pull grandlib/release
 Interactive session with GRANDLIB container
 =======================================
 
-By default , GRANDLIB image start with shell bash, so just ```-it``` option
+By default , a GRANDLIB image starts with a shell bash, so just use the  ```-it``` option
 
 ```
 jcolley:~$ docker run -it grandlib/release
@@ -124,7 +124,7 @@ root@b9f1a9f0f700:/home# exit
 jcolley:~$ 
 ```
 
-The default working directory is ```/home```. A another way to exit container is crtl+d
+The default working directory is ```/home```. Another way to exit container is crtl+d
 
 Link a local directory in your containers
 ===========================================
@@ -140,7 +140,7 @@ total 12
 drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
 -rw-r--r--  1 jcolley informatique    0 févr. 21 15:53 newfile.txt
 ```
-2. create a container with option ```-v `pwd`:/home/colley``` to link current directory to /home/colley in container and retrieve it in container
+2. create a container with the option ```-v `pwd`:/home/colley``` to link your current directory to /home/colley in a container
 ```
 jcolley$ docker run -it --rm -v `pwd`:/home/colley grandlib/release
 root@98b14f2a68c9:/home# cd /home/colley
@@ -151,9 +151,9 @@ drwxr-xr-x 16 20748 200 4096 Feb  3 15:45 grand
 ```
 **Note**:
 
-```--rm``` option delete container at exit, else you created different container for each ```docker run``` command and add it to container list with status "Exited".
+```--rm``` option deletes the container at exit, else you created different container for each ```docker run``` command and add it to container list with status "Exited".
 
-3. create  a file in container in the directory linked
+3. create  a file in the container in the directory linked
 4. exit docker
 ```
 root@98b14f2a68c9:/home/colley# touch new_file_from_container.txt
@@ -164,7 +164,7 @@ drwxr-xr-x 16 20748  200 4096 Feb  3 15:45 grand
 -rw-r--r--  1 20748  200    0 Feb 21 14:53 newfile.txt
 root@98b14f2a68c9:/home/colley# exit
 ```
-5. check if file created under existed
+5. check if the created file exists
 ```
 jcolley$ ls -l
 total 20
@@ -175,16 +175,16 @@ drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
 
 **Note**:
 
-The file created under container has **root owner** !
+The file created in the container has **root owner** !
 
-Re-used a container
+Re-use a container
 =================
 
-Instead to create and delete (with --rm option) your container each time, you can reused the instance of container with command ```docker start```
+Instead of creating and deleting (with --rm option) a container each time, you can re-use the instance of container with the command ```docker start```
 
-1. Create a container with option ```--name release_grand``` instead ```--rm```
-2. Create in container storage space, like /home a file
-3. Exit container
+1. Create a container with the option ```--name release_grand``` instead ```--rm```
+2. Create a file in the container storage space (e.g. /home)
+3. Exit the container
 ```
 jcolley$ docker run -it --name release_grand -v `pwd`:/home/colley grandlib/release
 root@34f8924399bd:/home# touch container_release_grand.txt
@@ -195,13 +195,13 @@ drwxr-xr-x 7 20748  200 4096 Feb 21 14:53 colley
 root@34f8924399bd:/home# exit
 exit
 ```
-4. Check if container with name release_grand exists
+4. Check if the container with name release_grand exists
 ```
 jcolley$ docker ps -a | grep release_grand
 CONTAINER ID   IMAGE                      COMMAND                  CREATED          STATUS                                     NAMES
 34f8924399bd   grandlib/release   "/bin/bash"              51 seconds ago   Exited (0) 11 seconds ago                  release_grand
 ```
-5. Restart it with command ```docker start```
+5. Restart it with the command ```docker start```
 ```
 jcolley$ docker start -ia release_grand
 root@34f8924399bd:/home# ls -l
@@ -210,12 +210,12 @@ drwxr-xr-x 7 20748  200 4096 Feb 21 14:53 colley
 -rw-r--r-- 1 root  root    0 Feb 21 15:21 container_release_grand.txt
 root@34f8924399bd:/home# exit
 ```
-You retrieve your file. In the same way you can install an application as your favorite IDE and thus customize your container to your needs.
+Your file is still there! In the same way you can install an application as your favorite IDE and thus customize your container to your needs.
 
 Enable graphics
 ===============
 
-To enable correctly graphics you can review the following tutorials:
+To enable graphics correctly you can review the following tutorials:
 * [Graphic configuration for Docker under Linux](docker_graphics_linux)
 * [Graphic configuration for Docker under Windows 10](docker_graphics_windows)
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
