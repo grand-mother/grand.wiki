@@ -216,7 +216,7 @@ Actually, you can generate API documentation with Doxygen.
 
 Doxygen is installed in docker image, so just do 
 ```
-make
+doxygen Doxyfile
 ```
 inside container in directory 
 ```
@@ -226,13 +226,14 @@ of grand git package, HTML result in
 ```
 grand/docs/apidoc-only/doxygen-rtd/html
 ```
-open it with your local web navigator, used ```-v``` option of ```docker run``` to share a local directory.
+
 
 ### Doxygen syntax
 
 * [Reference Doxygen syntax](https://www.doxygen.nl/manual/commands.html)
-
-* **Warning**: for python add **!** after the open characters of the docstring to enable Doxygen parser
+* [Doxygen and markdown](https://www.doxygen.nl/manual/markdown.html)
+* [Doxygen for python](https://www.doxygen.nl/manual/docblocks.html#pythonblocks)
+  * **Warning**: for python add **!** after the open characters of the docstring to enable Doxygen parser
 ```
 """!
 """
