@@ -55,6 +55,10 @@ For production in computer center, most of them use [Singularity](https://sylabs
 ```
 singularity build grandlib_release.sif docker://grandlib/release
 ```
+or at CCIN2P3 used an existing image here
+```
+/pbs/throng/trend/singularity
+```
 
 You can find an example of Singularity use with batch system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html#submitting-a-job-into-a-container).
 
