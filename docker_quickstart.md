@@ -22,7 +22,7 @@ Reference
 Installation
 -----------
 
-Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS.
+Follow the installation procedure given by [Docker documentation](https://docs.docker.com/engine/install/) for different OS. To [manage Docker as a non-root user](https://docs.docker.com/engine/install/linux-postinstall/)
 
 
 Images
