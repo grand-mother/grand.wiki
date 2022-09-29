@@ -66,7 +66,7 @@ You can find an example of Singularity use with batch system in [CCIN2P3 documen
 Developers
 ===========
 
-You can use GRANDLIB development environment docker image, available on [DockerHub grandlib/dev](https://hub.docker.com/r/grandlib/dev/tags). This docker is different release image, it doesn't contain any GRANDLIB code only the development environment. A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available. 
+You can use GRANDLIB development environment docker image, available on [DockerHub grandlib/dev](https://hub.docker.com/r/grandlib/dev/tags). This docker image is different of release image, it doesn't contain any GRANDLIB code only the development environment. A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available. 
 
 Minimal configuration for git/github
 -------------------
