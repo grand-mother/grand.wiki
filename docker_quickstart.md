@@ -104,10 +104,10 @@ Find in [GRANDLIB dockerhub](https://hub.docker.com/u/grandlib) different docker
 * release : contents GRANDLIB environment and an 'official' version of GRANDLIB ready to use
 
 
-No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/grandlib/release/tags), you can copy and paste it into your terminal, example:
+No configuration is required to retrieve an image. The command to retrieve an image is recalled for [each tag](https://hub.docker.com/r/grandlib/dev/tags), you can copy and paste it into your terminal, example:
 
 ```
-docker pull grandlib/release
+docker pull grandlib/dev
 ```
 
 
@@ -117,7 +117,7 @@ Interactive session with GRANDLIB container
 By default , a GRANDLIB image starts with a shell bash, so just use the  ```-it``` option
 
 ```
-jcolley:~$ docker run -it grandlib/release
+jcolley:~$ docker run -it grandlib/dev
 root@b9f1a9f0f700:/home# pwd
 /home
 root@b9f1a9f0f700:/home# exit
@@ -142,7 +142,7 @@ drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
 ```
 2. create a container with the option ```-v `pwd`:/home/colley``` to link your current directory to /home/colley in a container
 ```
-jcolley$ docker run -it --rm -v `pwd`:/home/colley grandlib/release
+jcolley$ docker run -it --rm -v `pwd`:/home/colley grandlib/dev
 root@98b14f2a68c9:/home# cd /home/colley
 root@98b14f2a68c9:/home/colley# ls -l
 total 12
@@ -182,32 +182,32 @@ Re-use a container
 
 Instead of creating and deleting (with --rm option) a container each time, you can re-use the instance of container with the command ```docker start```
 
-1. Create a container with the option ```--name release_grand``` instead ```--rm```
+1. Create a container with the option ```--name dev_grand``` instead ```--rm```
 2. Create a file in the container storage space (e.g. /home)
 3. Exit the container
 ```
-jcolley$ docker run -it --name release_grand -v `pwd`:/home/colley grandlib/release
-root@34f8924399bd:/home# touch container_release_grand.txt
+jcolley$ docker run -it --name dev_grand -v `pwd`:/home/colley grandlib/dev
+root@34f8924399bd:/home# touch container_dev_grand.txt
 root@34f8924399bd:/home# ls -l
 total 4
 drwxr-xr-x 7 20748  200 4096 Feb 21 14:53 colley
--rw-r--r-- 1 root  root    0 Feb 21 15:21 container_release_grand.txt
+-rw-r--r-- 1 root  root    0 Feb 21 15:21 container_dev_grand.txt
 root@34f8924399bd:/home# exit
 exit
 ```
-4. Check if the container with name release_grand exists
+4. Check if the container with name dev_grand exists
 ```
-jcolley$ docker ps -a | grep release_grand
+jcolley$ docker ps -a | grep dev_grand
 CONTAINER ID   IMAGE                      COMMAND                  CREATED          STATUS                                     NAMES
-34f8924399bd   grandlib/release   "/bin/bash"              51 seconds ago   Exited (0) 11 seconds ago                  release_grand
+34f8924399bd   grandlib/dev   "/bin/bash"              51 seconds ago   Exited (0) 11 seconds ago                  dev_grand
 ```
 5. Restart it with the command ```docker start```
 ```
-jcolley$ docker start -ia release_grand
+jcolley$ docker start -ia dev_grand
 root@34f8924399bd:/home# ls -l
 total 4
 drwxr-xr-x 7 20748  200 4096 Feb 21 14:53 colley
--rw-r--r-- 1 root  root    0 Feb 21 15:21 container_release_grand.txt
+-rw-r--r-- 1 root  root    0 Feb 21 15:21 container_dev_grand.txt
 root@34f8924399bd:/home# exit
 ```
 Your file is still there! In the same way you can install an application as your favorite IDE and thus customize your container to your needs.
