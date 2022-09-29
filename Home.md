@@ -9,7 +9,7 @@ Users
 Use a GRANDLIB release
 ----------------------
 
-You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/grandlib/release/tags). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available. A specific documentation for GRANDLIB users is available [here](https://grand-mother.github.io/grand-docs/).
+You can use GRANDLIB release in Docker image, available on [DockerHub grandlib](https://hub.docker.com/r/grandlib/release/tags). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available. A specific documentation for GRANDLIB users is available [here (need to update)](https://grand-mother.github.io/grand-docs/).
 
 ### With Jupyter Notebook
 
@@ -65,6 +65,8 @@ You can find an example of Singularity use with batch system in [CCIN2P3 documen
 
 Developers
 ===========
+
+You can use GRANDLIB development environment docker image, available on [DockerHub grandlib](https://hub.docker.com/r/grandlib/dev/tags). This docker is different release image, it doesn't contain any GRANDLIB code only the development environment. A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available. 
 
 Minimal configuration for git/github
 -------------------
