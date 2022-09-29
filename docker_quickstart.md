@@ -210,7 +210,17 @@ drwxr-xr-x 7 20748  200 4096 Feb 21 14:53 colley
 -rw-r--r-- 1 root  root    0 Feb 21 15:21 container_dev_grand.txt
 root@34f8924399bd:/home# exit
 ```
-Your file is still there! In the same way you can install an application as your favorite IDE and thus customize your container to your needs.
+Your file is still there! 
+
+Customize your container with favorite IDE
+==========================================
+
+In the same way you can install an application as your favorite IDE and thus customize your container to your needs.
+Example add IDE greany to your container:
+
+```
+apt install -y geany
+```
 
 Enable graphics
 ===============
