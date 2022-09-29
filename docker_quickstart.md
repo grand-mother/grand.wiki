@@ -222,6 +222,8 @@ Example add IDE greany to your container:
 apt install -y geany
 ```
 
+but before your need to enable graphics with docker
+
 Enable graphics
 ===============
 
