@@ -212,8 +212,8 @@ root@34f8924399bd:/home# exit
 ```
 Your file is still there! 
 
-Customize your container with favorite IDE
-==========================================
+Customize your container
+========================
 
 In the same way you can install an application as your favorite IDE and thus customize your container to your needs.
 Example add IDE greany to your container:
