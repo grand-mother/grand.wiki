@@ -97,7 +97,7 @@ A docker image with [GRANDLIB environment](https://hub.docker.com/r/grandlib/dev
 **Don't forget to initialize grand library before use it with script setup.sh in env directory**
 
 ```
-$ docker run -it --rm -v `pwd`:/home grandlib/dev
+$ docker run -it --rm -v $PWD:/home grandlib/dev
 root@58788b7dc04e:/home# ls grand
 bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  
 README.rst  src tests  wheel
@@ -131,7 +131,7 @@ Example with a shared volume, so we have a grand package in current directory
 ```
 $ ls grand
 bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  README.rst  src tests  wheel
-$ docker run -p 8888:8888 -it --rm -v `pwd`:/home grandlib/dev
+$ docker run -p 8888:8888 -it --rm -v $PWD:/home grandlib/dev
 root@58788b7dc04e:/home# ls grand
 bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  README.rst  src tests  wheel
 ```
