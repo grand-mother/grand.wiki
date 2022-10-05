@@ -140,9 +140,9 @@ total 12
 drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
 -rw-r--r--  1 jcolley informatique    0 févr. 21 15:53 newfile.txt
 ```
-2. create a container with the option ```-v `pwd`:/home/colley``` to link your current directory to /home/colley in a container
+2. create a container with the option ```-v $PWD:/home/colley``` to link your current directory to /home/colley in a container
 ```
-jcolley$ docker run -it --rm -v `pwd`:/home/colley grandlib/dev
+jcolley$ docker run -it --rm -v $PWD:/home/colley grandlib/dev
 root@98b14f2a68c9:/home# cd /home/colley
 root@98b14f2a68c9:/home/colley# ls -l
 total 12
@@ -186,7 +186,7 @@ Instead of creating and deleting (with --rm option) a container each time, you c
 2. Create a file in the container storage space (e.g. /home)
 3. Exit the container
 ```
-jcolley$ docker run -it --name dev_grand -v `pwd`:/home/colley grandlib/dev
+jcolley$ docker run -it --name dev_grand -v $PWD:/home/colley grandlib/dev
 root@34f8924399bd:/home# touch container_dev_grand.txt
 root@34f8924399bd:/home# ls -l
 total 4
