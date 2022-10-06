@@ -196,6 +196,10 @@ Quality tools are available in package in quality directory:
 * [coverage.py](https://coverage.readthedocs.io/en/stable/) (dynamic analysis of code from test case)
 * [mypy](http://mypy-lang.org/) (static analysis for optional typing)
 * [black](https://black.readthedocs.io/en/stable/) (code formatter)
+  * To disable black on a mathematical formula for example, you can use the directives:  "#fmt: off" and "#fmt: off"
+    
+
+
 
 see [readme.md](https://github.com/grand-mother/grand/blob/master/quality/readme.md). In Docker image quality tools are already installed.
 
