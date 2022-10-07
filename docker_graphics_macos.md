@@ -5,6 +5,7 @@
 * install Docker with your CPU version
 * in docker application  select setting/preferences add more memory
 * restart docker
+* xhost +
 * retrieve your <IP> address with : 
 ```
 ifconfig en0
