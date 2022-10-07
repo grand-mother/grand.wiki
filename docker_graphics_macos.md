@@ -11,7 +11,7 @@
 ifconfig en0
 ```
 
-* option for docker run
+* add this option at docker run
 ```
 -e DISPLAY=<IP>:0
 ```
