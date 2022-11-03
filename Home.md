@@ -73,7 +73,10 @@ Minimal configuration for git/github
 
 * How define your token github for continuous integration (CI)
 
-The github tokens can be generated with different rights, you must select **workflow** in setting/developer setting (last line left column)/Personal access tokens/generate new token. 
+The github tokens can be generated with different rights, you must select **workflow** in **setting**
+![github_setting_zoom](https://user-images.githubusercontent.com/6067228/199758759-6443653e-660a-4995-b051-ed775d0af315.png)
+
+than **developer setting** (last line left column)/Personal access tokens/generate new token. 
 
 ![token_SQ](https://user-images.githubusercontent.com/6067228/163419220-0f3db7e6-2886-4432-8241-10b0569da626.png)
 
