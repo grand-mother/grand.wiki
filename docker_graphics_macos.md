@@ -4,14 +4,20 @@
 * restart computer
 * install Docker with your CPU version
 * in docker application  select setting/preferences add more memory
-* restart docker
-* xhost +
+* restart docker application
 * retrieve your <IP> address with : 
 ```
 ifconfig en0
 ```
-
-* add this option at docker run
+and after 
+```bash
+xhost +
+```
+or 
+```bash
+xhost <IP>
+```
+* add this option to docker run command
 ```
 -e DISPLAY=<IP>:0
 ```
