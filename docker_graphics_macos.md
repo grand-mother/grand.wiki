@@ -9,7 +9,7 @@
 ```
 ifconfig en0
 ```
-* open a Terminal shell **within** the XQuartz application and add
+* open a Terminal shell **within the XQuartz application** (only needed for this step) and add
 ```bash
 xhost +
 ```
