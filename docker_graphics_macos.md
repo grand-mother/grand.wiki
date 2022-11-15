@@ -3,9 +3,9 @@
 * [XQuartz](https://www.xquartz.org/) installation
 * restart computer
 * install Docker with your CPU version
-* in the Docker application go to ``preferences > resources`` and add more memory
+* in the Docker application go to `preferences > resources` and add more memory
 * restart Docker application
-* retrieve your <IP> address in a Terminal shell with: 
+* retrieve your `<IP>` address in a Terminal shell with: 
 ```
 ifconfig en0
 ```
