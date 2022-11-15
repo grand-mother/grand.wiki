@@ -3,13 +3,13 @@
 * [XQuartz](https://www.xquartz.org/) installation
 * restart computer
 * install Docker with your CPU version
-* in docker application  select setting/preferences add more memory
-* restart docker application
-* retrieve your <IP> address with : 
+* in the Docker application go to preferences > resources and add more memory
+* restart Docker application
+* retrieve your <IP> address in a Terminal shell with: 
 ```
 ifconfig en0
 ```
-and after 
+* open a Terminal shell **within** the XQuartz application and add
 ```bash
 xhost +
 ```
@@ -17,7 +17,7 @@ or
 ```bash
 xhost <IP>
 ```
-* add this option to docker run command
+* add this option to the ```docker run``` command when creating a container
 ```
 -e DISPLAY=<IP>:0
 ```
