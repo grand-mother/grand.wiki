@@ -5,7 +5,7 @@
 * install Docker with your CPU version
 * in the Docker application go to `preferences > resources` and add more memory
 * restart Docker application
-* retrieve your ```bash <IP>``` address (`inet`) in a Terminal shell with: 
+* retrieve your `<IP>` address (`inet`) in a Terminal shell with: 
 ```
 ifconfig en0
 ```
