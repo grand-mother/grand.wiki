@@ -184,7 +184,7 @@ To use ROOT library a path mapping is necessary, in docker image ROOT is install
 Remarks : 
 1) Pycharm use word Root but it's ROOT library of CERN :-)
 2) Last Pycharm version may present a bug when configuring python interpreter in Docker. If building the docker image in Pycharm fails with message like `Introspection completed with error: com.github.dockerjava.api.exception.ConflictException: Status 409: {"message":"Container c4ae9500e054ab074ac9b7c9260ce925d3d5d743f719a11f7076a0a3a470c294 is not running"}` then you can use the following workaround : Open the Help menu, then  Find Action, search for Registry and uncheck python.use.targets.api
-(see: [https://youtrack.jetbrains.com/issue/PY-55444])
+(see: [https://youtrack.jetbrains.com/issue/PY-55444](https://youtrack.jetbrains.com/issue/PY-55444))
 
 
 ### VScode
