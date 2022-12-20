@@ -110,6 +110,10 @@ No configuration is required to retrieve an image. The command to retrieve an im
 docker pull grandlib/dev
 ```
 
+*NOTE:*
+
+A specific image for ARM64 is available with [tag 2.0](https://hub.docker.com/r/grandlib/dev/tags?page=1&name=2.0), for Apple M1 this 10 times faster than latest compiled for amd64
+
 
 Interactive session with GRANDLIB container
 =======================================
