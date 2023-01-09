@@ -179,7 +179,10 @@ drwxr-xr-x 16 jcolley informatique 4096 févr.  3 16:45 grand
 
 **Note**:
 
-The file created in the container has **root owner** !
+The file created in the container has **root owner** ! if you want to concern your username in docker container use this option with *docker run*:
+```
+--user "$(id -u):$(id -g)"
+```
 
 Re-use a container
 =================
