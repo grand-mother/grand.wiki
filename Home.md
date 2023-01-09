@@ -223,43 +223,37 @@ All developers have a personal project in [GRAND SonarQube server](https://sonar
 Application Program Interface (API) documentation
 -----------------------------------------
 
-Actually, you can generate API documentation with Doxygen. 
+Actually, you can generate API documentation with sphinx-apidoc 
 
-### Create Doxygen documentation
+### Create HTML API documentation
 
-Doxygen is installed in docker image, so just do 
+In grandlib/dev container you can create HTML API documentation with this script
 ```
-doxygen Doxyfile
+create_doc_html.sh
 ```
-inside container in directory 
+in directory 
 ```
-grand/docs/apidoc-only/doxygen-rtd
+grand/docs/apidoc-only/sphinx
 ```
 of grand git package, HTML result in 
 ```
-grand/docs/apidoc-only/doxygen-rtd/html
+grand/docs/apidoc-only/sphinx/build/html
 ```
+You can open it with your web browser.
 
+### Basic Sphinx syntax
 
-### Doxygen syntax
-
-* [Reference Doxygen syntax](https://www.doxygen.nl/manual/commands.html)
-* [Doxygen and markdown](https://www.doxygen.nl/manual/markdown.html)
-* [Doxygen for python](https://www.doxygen.nl/manual/docblocks.html#pythonblocks)
-  * **Warning**: for python add **!** after the open characters of the docstring to enable Doxygen parser
-```
-"""!
-"""
-```
 
 ### Convention for the parameters
 ```
-@param name_param (type): <[Unit]> short parameter description
+:param name_param : <[Unit]> short parameter description
+:type  name_param : <type>
 ```
 
 Example
 ```
-@param fr_max (float): [Hz] The maximal frequency of the bandpass filter
+:param fr_max: [Hz] The maximal frequency of the bandpass filter
+:type fr_max: float
 ```
 
 ### Templates of modules already Doxygen documented
