@@ -240,6 +240,14 @@ To enable graphics correctly you can review the following tutorials:
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
 
 
+Typical command for grandlib container
+======================================
+
+For linux
+---------
+```
+docker run -it --name grand4dev  -p 8888:8888 -v $PWD:/home --net=host -e="DISPLAY" -v="$HOME/.Xauthority:/root/.Xauthority:rw" --user "$(id -u):$(id -g)"  grandlib/dev
+```
 
 Clean commands
 ==============
