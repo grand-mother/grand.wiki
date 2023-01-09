@@ -241,10 +241,7 @@ grand/docs/apidoc-only/sphinx/build/html
 ```
 You can open it with your web browser.
 
-### Basic Sphinx syntax
-
-
-### Convention for the parameters
+### Convention for the parameters with Sphinx
 ```
 :param name_param : <[Unit]> short parameter description
 :type  name_param : <type>
@@ -255,12 +252,6 @@ Example
 :param fr_max: [Hz] The maximal frequency of the bandpass filter
 :type fr_max: float
 ```
-
-### Templates of modules already Doxygen documented
-
-* [manage_log](https://github.com/grand-mother/grand/blob/master/grand/manage_log.py)
-* [signal_processing](https://github.com/grand-mother/grand/blob/master/grand/extras/signal_processing.py)
-
 
 Development cycle proposal
 -----------------
