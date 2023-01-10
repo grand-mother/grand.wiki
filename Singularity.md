@@ -1,6 +1,3 @@
-Singularity and GRANDLIB
-========================
-
 On Linux, [Singularity][SINGULARITY] can be used as an alternative to
 [Docker][DOCKER]. Using Singularity instead of Docker may be easier or not,
 depending on your use case. Furthermore, on computing centers Singularity might
@@ -16,7 +13,7 @@ usually straightforward.
 
 
 Installation
-------------
+============
 
 On Debian and derivatives, the like Ubuntu, Singularity can be installed from
 the system package manager as `singularity-container`. For example,
@@ -30,7 +27,7 @@ installation instructions.
 
 
 Converting a Docker image
--------------------------
+=========================
 
 Converting a Docker image to a Singularity one can be done with a single command
 line. For example, a Singularity image of the GRANDLIB development environment
@@ -49,7 +46,7 @@ needed (nor recommended) at runtime. Only, when building the image.
 
 
 Starting a Singularity image
-----------------------------
+============================
 
 An interactive shell can be started in an image with the `singularity shell`
 command. For example,
