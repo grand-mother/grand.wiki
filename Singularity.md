@@ -26,8 +26,8 @@ Please refer to the [online documentation][SINGULARITY] for alternative
 installation instructions.
 
 
-Converting a Docker image
-=========================
+Converting from Docker
+======================
 
 Converting a Docker image to a Singularity one can be done with a single command
 line. For example, a Singularity image of the GRANDLIB development environment
@@ -45,8 +45,8 @@ command) when building the Singularity image. However, *root* privileges are not
 needed (nor recommended) at runtime. Only, when building the image.
 
 
-Starting a Singularity image
-============================
+Starting a shell
+================
 
 An interactive shell can be started in an image with the `singularity shell`
 command. For example,
