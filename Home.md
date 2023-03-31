@@ -48,7 +48,7 @@ If your script used some plots, you must enable correctly graphics in docker, yo
 * [Graphic configuration for Docker under MacOS](docker_graphics_macos)
 
 
-Use a GRANDLIB release in computing center
+Use GRANDLIB environment in computing center
 -----------------------------
 
 For production in computer center, most of them use [Apptainer](https://apptainer.org/docs/user/latest/) (or Singularity same CLI as Apptainer) instead Docker. So you can create from Docker image a Apptainer image with this command:
