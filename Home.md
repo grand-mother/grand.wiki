@@ -51,16 +51,24 @@ If your script used some plots, you must enable correctly graphics in docker, yo
 Use a GRANDLIB release in computing center
 -----------------------------
 
-For production in computer center, most of them use [Singularity](https://sylabs.io/guides/latest/user-guide/) instead Docker. So you can create from Docker image a Singularity image with this command:
+For production in computer center, most of them use [Apptainer](https://apptainer.org/docs/user/latest/) (or Singularity same CLI as Apptainer) instead Docker. So you can create from Docker image a Apptainer image with this command:
 ```
-singularity build grandlib_release.sif docker://grandlib/release
+apptainer build grandlib_xxxx.sif docker://grandlib/xxx:yyy
 ```
 or at CCIN2P3 used an existing image here
 ```
-/pbs/throng/trend/singularity
+$THRONG_DIR/apptainer
 ```
 
-You can find an example of Singularity use with batch system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html#submitting-a-job-into-a-container).
+**Use Apptainer in interactive node**
+
+```
+apptainer shell --bind /pbs,/sps/grand /path/to/grandlib_xxxx.sif
+```
+
+**Use Apptainer in computing node**
+
+You can find an example of Apptainer/Singularity use with batch system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html#submitting-a-job-into-a-container).
 
 
 Developers
