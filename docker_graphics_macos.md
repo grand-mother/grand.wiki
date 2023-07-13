@@ -4,6 +4,7 @@
 * restart computer
 * install Docker with your CPU version
 * in the Docker application go to `preferences > resources` and add more memory
+* X11 preference security, select "Allow connection from network clients"
 * restart Docker application
 * retrieve your `<IP>` address (`inet`) in a Terminal shell with: 
 ```
