@@ -39,6 +39,12 @@ Option to add for docker run:
 -e DISPLAY=$DISPLAY
 ```
 
+## Check
+
+```
+python -m tkinter
+```
+
 Reference
 =========
 
