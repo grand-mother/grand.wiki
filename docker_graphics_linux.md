@@ -34,6 +34,12 @@ Tested on :
 * ubuntu 20.04
 * ubuntu 18.04
 
+## Check
+
+```
+python -m tkinter
+```
+
 Reference:
 * https://leimao.github.io/blog/Docker-Container-GUI-Display/
 
