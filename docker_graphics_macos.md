@@ -23,6 +23,11 @@ xhost <IP>
 -e DISPLAY=<IP>:0
 ```
  
+## Check
+
+```
+python -m tkinter
+```
 
 # Reference 
 
