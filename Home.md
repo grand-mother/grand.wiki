@@ -9,6 +9,8 @@ Users
 Use a GRANDLIB release
 ----------------------
 
+Note : not yet available, only with demo mode
+
 You can use GRANDLIB release in Docker image, available on [DockerHub grandlib/release](https://hub.docker.com/r/grandlib/release/tags). A basic tutorial to use [docker for GRANDLIB](docker_quickstart) is available. A specific documentation for GRANDLIB users is available [here (need to update)](https://grand-mother.github.io/grand-docs/).
 
 ### With Jupyter Notebook
