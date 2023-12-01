@@ -105,11 +105,12 @@ If you have only one git account, you can use `--global` option instead `--local
 Development environment
 -----------------------
 
-A docker image with [GRANDLIB environment](https://hub.docker.com/r/grandlib/dev/tags) is available without source of GRANDLIB. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v``` to access to your data or sources, see basic tutorial to use [docker for GRANDLIB](docker_quickstart).
+A docker image with [GRANDLIB environment](https://hub.docker.com/r/grandlib/dev/tags) is available **without source of GRANDLIB**. You can clone GRANDLIB package inside container or outside and add a link between container/local direction with option ```-v``` to access to your data or sources, see basic tutorial to use [docker for GRANDLIB](docker_quickstart).
 
 **Don't forget to initialize grand library before use it with script setup.sh in env directory**
 
 ```
+$ git clone https://github.com/grand-mother/grand.git
 $ docker run -it --rm -v $PWD:/home grandlib/dev
 root@58788b7dc04e:/home# ls grand
 bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  
