@@ -269,3 +269,18 @@ Images
 ```
 docker rmi <IMAGE ID>
 ```
+
+Use GRANDLIB in docker
+======================
+
+```
+$ git clone https://github.com/grand-mother/grand.git
+$ docker run -it --rm -v $PWD:/home grandlib/dev
+root@58788b7dc04e:/home# ls grand
+bin  COPYING.LESSER  docs  env   examples  grand  lib  LICENSE  log.txt  quality  
+README.rst  src tests  wheel
+root@dc6f5b78ef35:/home# cd grand
+root@dc6f5b78ef35:/home/grand# source env/setup.sh
+....
+
+```
