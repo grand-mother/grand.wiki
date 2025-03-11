@@ -71,7 +71,7 @@ apptainer shell --bind /pbs,/sps/grand /path/to/grandlib_xxxx.sif
 
 **Use Apptainer on a computing node**
 
-You can find an example of Apptainer/Singularity use with batch system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/software/singularity.html#submitting-a-job-into-a-container).
+You can find an example of Apptainer/Singularity use with batch system in [CCIN2P3 documentation](https://doc.cc.in2p3.fr/en/Software/apptainer.html#submitting-a-job-into-a-container).
 
 
 Developers
