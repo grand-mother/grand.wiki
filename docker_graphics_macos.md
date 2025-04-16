@@ -30,7 +30,7 @@ python -m tkinter
 ```
 
 ## Problems
-If this does not work, one solution is to run `socat`, to forward a TCP port to a UNIX socket. You'll need to install `socat`, ex. `brew install socat`
+If this does not work, one solution is to run `socat`, to forward a TCP port to a UNIX socket. You'll need to install `socat`, ex. `brew install socat`. Then, in a terminal
 ```
 socat TCP-LISTEN:6001,reuseaddr,fork UNIX-CLIENT:\"$DISPLAY\"
 ```
