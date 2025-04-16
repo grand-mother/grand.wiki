@@ -30,11 +30,11 @@ python -m tkinter
 ```
 
 ## Problems
-If this does not work, one solution is to run (you'll need to install `socat`, ex. `brew install socat`)
+If this does not work, one solution is to run `socat`. You'll need to install `socat`, ex. `brew install socat`
 ```
 socat TCP-LISTEN:6001,reuseaddr,fork UNIX-CLIENT:\"$DISPLAY\"
 ```
-and then run the docker, for instance
+Then run the docker, for instance
 ```
 docker run -p 8888:8888 -e DISPLAY=host.docker.internal:1.0 -it --rm -v $PWD:/home grandlib/dev
 ```
