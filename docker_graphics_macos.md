@@ -29,6 +29,16 @@ xhost <IP>
 python -m tkinter
 ```
 
+## Problems
+If this does not work, one solution is to run (you'll need to install `socat`, ex. `brew install socat`)
+```
+socat TCP-LISTEN:6001,reuseaddr,fork UNIX-CLIENT:\"$DISPLAY\"
+```
+and then run the docker
+```
+docker run -p 8888:8888 -e DISPLAY=host.docker.internal:1.0 -it --rm -v $PWD:/home grandlib/dev
+```
+
 # Reference 
 
 Watch this [video](https://www.youtube.com/watch?v=cNDR6Z24KLM) 
