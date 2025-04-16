@@ -34,7 +34,7 @@ If this does not work, one solution is to run (you'll need to install `socat`, e
 ```
 socat TCP-LISTEN:6001,reuseaddr,fork UNIX-CLIENT:\"$DISPLAY\"
 ```
-and then run the docker
+and then run the docker, for instance
 ```
 docker run -p 8888:8888 -e DISPLAY=host.docker.internal:1.0 -it --rm -v $PWD:/home grandlib/dev
 ```
